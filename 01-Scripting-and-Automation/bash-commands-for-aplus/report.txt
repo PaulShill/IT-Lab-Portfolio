@@ -1,0 +1,3 @@
+Linux Bash commands lab
+learning file management and navigation
+Comptia A+ Core 2 preperation
