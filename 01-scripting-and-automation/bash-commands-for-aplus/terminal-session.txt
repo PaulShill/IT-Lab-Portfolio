@@ -1,1056 +1,0 @@
-Script started on 2026-11-30 11:04:09+00:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="160" LINES="37"]
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ mkdir documents
-[?2004l]133;C\]666;vte.shell.preexec!\]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ rouch [K[K[K[K[K[Ktouch report.txt
-[?2004l]133;C\]666;vte.shell.preexec!\]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ re[Kmdir documents
-[?2004l]133;C\]666;vte.shell.preexec!\]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ ,[Kmkdir practice
-[?2004l]133;C\]666;vte.shell.preexec!\]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ touch notes.txt
-[?2004l]133;C\]666;vte.shell.preexec!\]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ touch report.txt
-[?2004l]133;C\]666;vte.shell.preexec!\]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ ls
-[?2004l]133;C\]666;vte.shell.preexec!\notes.txt  [0m[01;34mpractice[0m  report.txt  terminal-session.txt
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ cp report.txt repor-ba[K[K[Kt-backup.txt
-[?2004l]133;C\]666;vte.shell.preexec!\]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ cp -r practice practice-backp[Kup
-[?2004l]133;C\]666;vte.shell.preexec!\]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ ls
-[?2004l]133;C\]666;vte.shell.preexec!\notes.txt  [0m[01;34mpractice[0m  [01;34mpractice-backup[0m  report-backup.txt  report.txt  terminal-session.txt
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ mv report.txt final-report.txt
-[?2004l]133;C\]666;vte.shell.preexec!\]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ mv final-report.txt practice/
-[?2004l]133;C\]666;vte.shell.preexec!\]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ ls
-[?2004l]133;C\]666;vte.shell.preexec!\notes.txt  [0m[01;34mpractice[0m  [01;34mpractice-backup[0m  report-backup.txt  terminal-session.txt
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ cd pracic[K[Ktice/
-[?2004l]133;C\]666;vte.shell.preexec!\]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus/practice\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus/practice\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus/practice[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus/practice[00m$ ls
-[?2004l]133;C\]666;vte.shell.preexec!\final-report.txt
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus/practice\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus/practice\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus/practice[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus/practice[00m$ d[Kcd ..
-[?2004l]133;C\]666;vte.shell.preexec!\]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ rm notes.txt
-[?2004l]133;C\]666;vte.shell.preexec!\]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ rm -r practice
-[?2004l]133;C\]666;vte.shell.preexec!\]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ cp report.[K[K[K[K[K[K[K[K[K[Kls
-[?2004l]133;C\]666;vte.shell.preexec!\[0m[01;34mpractice-backup[0m  report-backup.txt  terminal-session.txt
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ touch report.txt
-[?2004l]133;C\]666;vte.shell.preexec!\]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ ls
-[?2004l]133;C\]666;vte.shell.preexec!\[0m[01;34mpractice-backup[0m  report-backup.txt  report.txt  terminal-session.txt
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ cp report.txt report-backup.txt
-[?2004l]133;C\]666;vte.shell.preexec!\]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ ls
-[?2004l]133;C\]666;vte.shell.preexec!\[0m[01;34mpractice-backup[0m  report-backup.txt  report.txt  terminal-session.txt
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ touch notes.txt
-[?2004l]133;C\]666;vte.shell.preexec!\]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ mv notes.txt meeting-notes.txt
-[?2004l]133;C\]666;vte.shell.preexec!\]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ ls
-[?2004l]133;C\]666;vte.shell.preexec!\meeting-notes.txt  [0m[01;34mpractice-backup[0m  report-backup.txt  report.txt  terminal-session.txt
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ mv meeting-notes documents\
-[?2004l[?2004h> 
-[?2004l]133;C\]666;vte.shell.preexec!\mv: cannot stat 'meeting-notes': No such file or directory
-]666;vte.shell.postexec=1\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ mv meeting-notes.txt documents\
-[?2004l[?2004h> 
-[?2004l]133;C\]666;vte.shell.preexec!\]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ ls
-[?2004l]133;C\]666;vte.shell.preexec!\documents  [0m[01;34mpractice-backup[0m  report-backup.txt  report.txt  terminal-session.txt
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ ls
-[?2004l]133;C\]666;vte.shell.preexec!\documents  [0m[01;34mpractice-backup[0m  report-backup.txt  report.txt  terminal-session.txt
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ mkdir documents
-[?2004l]133;C\]666;vte.shell.preexec!\mkdir: documents: File exists
-]666;vte.shell.postexec=1\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ rmdocume[K[K[K[K[K[K documents
-[?2004l]133;C\]666;vte.shell.preexec!\]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ ls
-[?2004l]133;C\]666;vte.shell.preexec!\[0m[01;34mpractice-backup[0m  report-backup.txt  report.txt  terminal-session.txt
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ mkdir documents
-[?2004l]133;C\]666;vte.shell.preexec!\]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ ls
-[?2004l]133;C\]666;vte.shell.preexec!\[0m[01;34mdocuments[0m  [01;34mpractice-backup[0m  report-backup.txt  report.txt  terminal-session.txt
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ touch meeting-notes.txt
-[?2004l]133;C\]666;vte.shell.preexec!\]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ ls
-[?2004l]133;C\]666;vte.shell.preexec!\[0m[01;34mdocuments[0m  meeting-notes.txt  [01;34mpractice-backup[0m  report-backup.txt  report.txt  terminal-session.txt
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ mv meeting-notes.txt documents\
-[?2004l[?2004h> 
-[?2004l]133;C\]666;vte.shell.preexec!\]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ ls
-[?2004l]133;C\]666;vte.shell.preexec!\[0m[01;34mdocuments[0m  [01;34mpractice-backup[0m  report-backup.txt  report.txt  terminal-session.txt
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ cd documents
-[?2004l]133;C\]666;vte.shell.preexec!\]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus/documents\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus/documents\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus/documents[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus/documents[00m$ ls
-[?2004l]133;C\]666;vte.shell.preexec!\meeting-notes.txt
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus/documents\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus/documents\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus/documents[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus/documents[00m$ cd //[K[K..
-[?2004l]133;C\]666;vte.shell.preexec!\]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ rm report-backup.txt
-[?2004l]133;C\]666;vte.shell.preexec!\]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ ls -a
-[?2004l]133;C\]666;vte.shell.preexec!\[0m[01;34m.[0m  [01;34m..[0m  [01;34mdocuments[0m  [01;34mpractice-backup[0m  report.txt  terminal-session.txt
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ ls -R
-[?2004l]133;C\]666;vte.shell.preexec!\.:
-[0m[01;34mdocuments[0m  [01;34mpractice-backup[0m  report.txt  terminal-session.txt
-
-./documents:
-meeting-notes.txt
-
-./practice-backup:
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ cat report.txt
-[?2004l]133;C\]666;vte.shell.preexec!\]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ ls[K[Kecho "Lix[Knux Bash commands lab" /[K?[K>re[K[K report.txt
-[?2004l]133;C\]666;vte.shell.preexec!\]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ ls
-[?2004l]133;C\]666;vte.shell.preexec!\[0m[01;34mdocuments[0m  [01;34mpractice-backup[0m  report.txt  terminal-session.txt
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ echo "Learning file mag[Knagmet[Kment [K[K[K[K[K[K[Kement and nd[Kavigation" ls[K..[K[K[K[Kecho "Linux Bash commands lab" > report.txt[C[1@>[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1@l[1@e[1@r[1P[1@a[1@r[1@n[1@i[1@n[1@g[1@ [1@f[1@i[1@l[1@e[1@ [1@m[1@a[1@g[1P[1@n[1@a[1@g[1@e[1@m[1@e[1@n[1@t[1@ [1@a[1@n[1@d[1@ [1@n[1@a[1@v[1@i[1@g[1@at" >> report.txt [A]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ci" >> report.txt[A]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Co" >> report.txt[A]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cn" >> report.txt[A]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C" >> report.[1@t[A]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
-
-[?2004l[?2004h> 
-[?2004l[?2004h> ^C[?2004l[?2004h[?2004l
-]666;vte.shell.postexec=130\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ echo "learning file management and navigation"" >> report.txt 
-[A[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C >> report.t[1P[A]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
-
-[?2004l]133;C\]666;vte.shell.preexec!\]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ echo "Comptia A+ Core 2 prop[K[Kepr[Keration" >> report.txt
-[?2004l]133;C\]666;vte.shell.preexec!\]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ cat report.txt
-[?2004l]133;C\]666;vte.shell.preexec!\Linux Bash commands lab
-learning file management and navigation
-Comptia A+ Core 2 preperation
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ less report.txt
-[?2004l]133;C\]666;vte.shell.preexec!\[?1049h[22;0;0t[37;1H[?1h=Linux Bash commands lab
-learning file management and navigation
-Comptia A+ Core 2 preperation
-[7mreport.txt (END)[27m[K[K[K[7m(END)[27m[K[H[2J[H[H[2J[HLinux Bash commands lab
-learning file management and navigation
-Comptia A+ Core 2 preperation
-[1m~[0m
-[1m~[0m
-[1m~[0m
-[1m~[0m
-[1m~[0m
-[1m~[0m
-[1m~[0m
-[1m~[0m
-[1m~[0m
-[1m~[0m
-[1m~[0m
-[1m~[0m
-[1m~[0m
-[1m~[0m
-[1m~[0m
-[1m~[0m
-[1m~[0m
-[1m~[0m
-[1m~[0m
-[1m~[0m
-[1m~[0m
-[1m~[0m
-[1m~[0m
-[1m~[0m
-[1m~[0m
-[1m~[0m
-[1m~[0m
-[1m~[0m
-[1m~[0m
-[1m~[0m
-[1m~[0m
-[1m~[0m
-[1m~[0m
-[7m(END)[27m[K[K[K[7m(END)[27m[K[K [KESCESC[Kee[K[7m(END)[27m[K[K[K[7m(END)[27m[K[K[K[7m(END)[27m[K[K[?1l>[?1049l[23;0;0t]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ more report.txt
-[?2004l]133;C\]666;vte.shell.preexec!\Linux Bash commands lab
-learning file management and navigation
-Comptia A+ Core 2 preperation
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ [K]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ [K]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ [K]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ [K]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ pwd
-[?2004l]133;C\]666;vte.shell.preexec!\/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ find . -name "report.txt"
-[?2004l]133;C\]666;vte.shell.preexec!\./report.txt
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ ls
-[?2004l]133;C\]666;vte.shell.preexec!\[0m[01;34mdocuments[0m  [01;34mpractice-backup[0m  report.txt  terminal-session.txt
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ find . -type d
-[?2004l]133;C\]666;vte.shell.preexec!\.
-./documents
-./practice-backup
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ find . -type f
-[?2004l]133;C\]666;vte.shell.preexec!\./documents/meeting-notes.txt
-./terminal-session.txt
-./report.txt
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ grep "Linux" report.txt
-[?2004l]133;C\]666;vte.shell.preexec!\[01;31m[KLinux[m[K Bash commands lab
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ grep -i "lini[Kux" report.txt
-[?2004l]133;C\]666;vte.shell.preexec!\[01;31m[KLinux[m[K Bash commands lab
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ grep -n "core 2" report.txt
-[?2004l]133;C\]666;vte.shell.preexec!\]666;vte.shell.postexec=1\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ cat report.txt
-[?2004l]133;C\]666;vte.shell.preexec!\Linux Bash commands lab
-learning file management and navigation
-Comptia A+ Core 2 preperation
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ grep -n -i "core 2" report.txt
-[?2004l]133;C\]666;vte.shell.preexec!\[32m[K3[m[K[36m[K:[m[KComptia A+ [01;31m[KCore 2[m[K preperation
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ cr[K[Kgrep -c -i "linux" report.txt
-[?2004l]133;C\]666;vte.shell.preexec!\1
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ grep -r -i "linux" report.txt[K[K[K[K[K[K[K[K[K[K.
-[?2004l]133;C\]666;vte.shell.preexec!\grep: ./terminal-session.txt: binary file matches
-[35m[K./report.txt[m[K[36m[K:[m[K[01;31m[KLinux[m[K Bash commands lab
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ [K]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ [K]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ [K]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ head report.txt
-[?2004l]133;C\]666;vte.shell.preexec!\Linux Bash commands lab
-learning file management and navigation
-Comptia A+ Core 2 preperation
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ head -n 2 report.txt
-[?2004l]133;C\]666;vte.shell.preexec!\Linux Bash commands lab
-learning file management and navigation
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ tail report.txt
-[?2004l]133;C\]666;vte.shell.preexec!\Linux Bash commands lab
-learning file management and navigation
-Comptia A+ Core 2 preperation
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ tail -n report.txt
-[?2004l]133;C\]666;vte.shell.preexec!\tail: invalid number of lines: 'report.txt'
-]666;vte.shell.postexec=1\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ tail -n 2 rp[Keport.txt
-[?2004l]133;C\]666;vte.shell.preexec!\learning file management and navigation
-Comptia A+ Core 2 preperation
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ wc report.txt
-[?2004l]133;C\]666;vte.shell.preexec!\ 3 14 94 report.txt
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ wc -1[Kl report.txt
-[?2004l]133;C\]666;vte.shell.preexec!\3 report.txt
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ wc -w report.txt
-[?2004l]133;C\]666;vte.shell.preexec!\14 report.txt
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ wc -b reor[K[Kport.txt
-[?2004l]133;C\]666;vte.shell.preexec!\[31merror[0m: unexpected argument '[33m-b[0m' found
-
-  [32mtip[0m: to pass '-b' as a value, use '-- -b'
-
-Usage: wc [OPTION]... [FILE]...
-
-For more information, try '--help'.
-]666;vte.shell.postexec=1\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ wc -c report.txt
-[?2004l]133;C\]666;vte.shell.preexec!\94 report.txt
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ wc -m report.txt
-[?2004l]133;C\]666;vte.shell.preexec!\94 report.txt
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ ls -l | grep "report"
-[?2004l]133;C\]666;vte.shell.preexec!\-rw-rw-r-- 1 paul-ubuntu paul-ubuntu    94 Nov 30 11:21 [01;31m[Kreport[m[K.txt
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ ls -l | grep "report"
-[?2004l]133;C\]666;vte.shell.preexec!\-rw-rw-r-- 1 paul-ubuntu paul-ubuntu    94 Nov 30 11:21 [01;31m[Kreport[m[K.txt
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ ls[K[Kls -l | grep "report" | wc -l
-[?2004l]133;C\]666;vte.shell.preexec!\1
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ ls -r -l | grep "Linux" | wc -l
-[?2004l]133;C\]666;vte.shell.preexec!\0
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ echo eport[K[K[K[K[Krepot[Krt.txt
-[?2004l]133;C\]666;vte.shell.preexec!\report.txt
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ tail[K[K[K[Kls -R -l | grep "linux" | wc -l
-[?2004l]133;C\]666;vte.shell.preexec!\0
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ ls -l | grey [K[Kp -r "linux" | wc -l
-[?2004l]133;C\]666;vte.shell.preexec!\grep: terminal-session.txt: binary file matches
-0
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ ls -l | grep -r "linux" | wc -l[C[C[C[C[C[C[C[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kls -R -l | grep "linux" | wc -l[C[1@ [1@.
-[?2004l]133;C\]666;vte.shell.preexec!\grep: .: Is a directory
-0
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ grep -r "linux" . | wc -l
-[?2004l]133;C\]666;vte.shell.preexec!\grep: ./terminal-session.txt: binary file matches
-0
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ grep -r "[K[K[K[K[K[K[K[K[Kgrep -r "linux" . | wc -l[1P[1@L
-[?2004l]133;C\]666;vte.shell.preexec!\grep: ./terminal-session.txt: binary file matches
-1
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ touch names.txt
-[?2004l]133;C\]666;vte.shell.preexec!\]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ ls
-[?2004l]133;C\]666;vte.shell.preexec!\[0m[01;34mdocuments[0m  names.txt  [01;34mpractice-backup[0m  report.txt  terminal-session.txt
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ man ls
-[?2004l]133;C\]666;vte.shell.preexec!\[?1049h[22;0;0t[37;1H[?1h=[4mLS[24m(1)                                                               General Commands Manual                                                               [4mLS[24m(1)[m
-[m
-[1mNAME[0m[m
-       ls - List directory contents.  Ignore files and directories starting with a '.' by default[m
-[m
-[1mSYNOPSIS[0m[m
-       [1mls  [22m[[1m--help[22m]  [[1m--format[22m]  [[1m-C  [22m]  [[1m-l[22m|[1m--long[22m]  [[1m-x  [22m]  [[1m-T[22m|[1m--tabsize[22m] [[1m-m [22m] [[1m--zero[22m] [[1m-D[22m|[1m--dired[22m] [[1m--hyperlink[22m] [[1m-1 [22m] [[1m-o [22m] [[1m-g [22m] [[1m-n[22m|[1m--numeric-uid-gid[22m][m
-       [[1m--quoting-style[22m] [[1m-N[22m|[1m--literal[22m] [[1m-b[22m|[1m--escape[22m]  [[1m-Q[22m|[1m--quote-name[22m]  [[1m-q[22m|[1m--hide-control-chars[22m]  [[1m--show-control-chars[22m]  [[1m--time[22m]  [[1m-c  [22m]  [[1m-u  [22m]  [[1m--hide[22m][m
-       [[1m-I[22m|[1m--ignore[22m] [[1m-B[22m|[1m--ignore-backups[22m] [[1m--sort[22m] [[1m-S [22m] [[1m-t [22m] [[1m-v [22m] [[1m-X [22m] [[1m-U [22m] [[1m-L[22m|[1m--dereference[22m] [[1m--dereference-command-line-symlink-to-dir[22m] [[1m-H[22m|[1m--derefer‐[0m[m
-       [1mence-command-line[22m]  [[1m-G[22m|[1m--no-group[22m]  [[1m--author[22m]  [[1m-a[22m|[1m--all[22m]  [[1m-A[22m|[1m--almost-all[22m]  [[1m-f  [22m]  [[1m-d[22m|[1m--directory[22m]  [[1m-h[22m|[1m--human-readable[22m]  [[1m-k[22m|[1m--kibibytes[22m] [[1m--si[22m][m
-       [[1m--block-size[22m] [[1m-i[22m|[1m--inode[22m] [[1m-r[22m|[1m--reverse[22m] [[1m-R[22m|[1m--recursive[22m] [[1m-w[22m|[1m--width[22m] [[1m-s[22m|[1m--size[22m] [[1m--color[22m] [[1m--indicator-style[22m] [[1m-F[22m|[1m--classify[22m] [[1m--file-type[22m]  [[1m-p  [22m][m
-       [[1m--time-style[22m] [[1m--full-time[22m] [[1m-Z[22m|[1m--context[22m] [[1m--group-directories-first[22m] [[1m-V[22m|[1m--version[22m] [[4mpaths[24m][m
-[m
-[1mDESCRIPTION[0m[m
-       List directory contents.  Ignore files and directories starting with a '.' by default[m
-[m
-[1mOPTIONS[0m[m
-       [1m--help [22mPrint help information.[m
-[m
-       [1m--format[0m[m
-              Set the display format.[m
-[m
-       [1m-C     [22mDisplay the files in columns.[m
-[m
-       [1m-l[22m, [1m--long[0m[m
-              Display detailed information.[m
-[m
-       [1m-x     [22mList entries in rows instead of in columns.[m
-[m
-       [1m-T[22m, [1m--tabsize [4m[22m<COLS>[0m[m
-              Assume tab stops at each COLS instead of 8[m
-[m
-       [1m-m     [22mList entries separated by commas.[m
-[m
-       [1m--zero [22mList entries separated by ASCII NUL characters.[m
-[m
-[7m Manual page ls(1) line 1 (press h for help or q to quit)[27m[K[K[?1l>[?1049l[23;0;0t]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ man grep
-[?2004l]133;C\]666;vte.shell.preexec!\[?1049h[22;0;0t[37;1H[?1h=[4mGREP[24m(1)                                                                  User Commands                                                                  [4mGREP[24m(1)[m
-[m
-[1mNAME[0m[m
-       grep, egrep, fgrep, rgrep - print lines that match patterns[m
-[m
-[1mSYNOPSIS[0m[m
-       [1mgrep [22m[[4mOPTION[24m]... [4mPATTERNS[24m [[4mFILE[24m]...[m
-       [1mgrep [22m[[4mOPTION[24m]... [1m-e [4m[22mPATTERNS[24m ... [[4mFILE[24m]...[m
-       [1mgrep [22m[[4mOPTION[24m]... [1m-f [4m[22mPATTERN_FILE[24m ... [[4mFILE[24m]...[m
-[m
-[1mDESCRIPTION[0m[m
-       [1mgrep  [22msearches for patterns in each [4mFILE[24m.  In the synopsis's first form, which is used if no [1m-e [22mor [1m-f [22moptions are present, the first operand [4mPATTERNS[24m is[m
-       one or more patterns separated by newline characters, and [1mgrep [22mprints each line that matches a pattern.  Typically [4mPATTERNS[24m should be quoted  when  [1mgrep[0m[m
-       is used in a shell command.[m
-[m
-       A [4mFILE[24m of “[1m-[22m” stands for standard input.  If no [4mFILE[24m is given, recursive searches examine the working directory, and nonrecursive searches read standard[m
-       input.[m
-[m
-       Debian  also  includes  the variant programs [1megrep[22m, [1mfgrep [22mand [1mrgrep[22m.  These programs are the same as [1mgrep -E[22m, [1mgrep -F[22m, and [1mgrep -r[22m, respectively.  These[m
-       variants are deprecated upstream, but Debian provides for backward compatibility. For portability reasons,  it  is  recommended  to  avoid  the  variant[m
-       programs, and use [1mgrep [22mwith the related option instead.[m
-[m
-[1mOPTIONS[0m[m
-   [1mGeneric Program Information[0m[m
-       [1m--help [22mOutput a usage message and exit.[m
-[m
-       [1m-V[22m, [1m--version[0m[m
-              Output the version number of [1mgrep [22mand exit.[m
-[m
-   [1mPattern Syntax[0m[m
-       [1m-E[22m, [1m--extended-regexp[0m[m
-              Interpret [4mPATTERNS[24m as extended regular expressions (EREs, see below).[m
-[m
-       [1m-F[22m, [1m--fixed-strings[0m[m
-              Interpret [4mPATTERNS[24m as fixed strings, not regular expressions.[m
-[m
-[7m Manual page grep(1) line 1 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-G[22m, [1m--basic-regexp[0m[m
-[7m Manual page grep(1) line 2 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Interpret [4mPATTERNS[24m as basic regular expressions (BREs, see below).  This is the default.[m
-[7m Manual page grep(1) line 3 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 4 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-P[22m, [1m--perl-regexp[0m[m
-[7m Manual page grep(1) line 5 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Interpret  [4mPATTERNS[24m  as Perl-compatible regular expressions (PCREs).  This option is experimental when combined with the [1m-z [22m([1m--null-data[22m) option,[m
-[7m Manual page grep(1) line 6 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              and [1mgrep -P [22mmay warn of unimplemented features.[m
-[7m Manual page grep(1) line 7 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 8 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K   [1mMatching Control[0m[m
-[7m Manual page grep(1) line 9 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-e [4m[22mPATTERNS[24m, [1m--regexp=[4m[22mPATTERNS[0m[m
-[7m Manual page grep(1) line 10 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Use [4mPATTERNS[24m as the patterns.  If this option is used multiple times or is combined with the [1m-f [22m([1m--file[22m) option, search for all  patterns  given.[m
-[7m Manual page grep(1) line 11 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              This option can be used to protect a pattern beginning with “-”.[m
-[7m Manual page grep(1) line 12 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 13 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-f [4m[22mFILE[24m, [1m--file=[4m[22mFILE[0m[m
-[7m Manual page grep(1) line 14 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Obtain  patterns  from  [4mFILE[24m,  one  per line.  If this option is used multiple times or is combined with the [1m-e [22m([1m--regexp[22m) option, search for all[m
-[7m Manual page grep(1) line 15 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              patterns given.  The empty file contains zero patterns, and therefore matches nothing.  If [4mFILE[24m is [1m- [22m, read patterns from standard input.[m
-[7m Manual page grep(1) line 16 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 17 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-i[22m, [1m--ignore-case[0m[m
-[7m Manual page grep(1) line 18 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Ignore case distinctions in patterns and input data, so that characters that differ only in case match each other.[m
-[7m Manual page grep(1) line 19 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 20 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m--no-ignore-case[0m[m
-[7m Manual page grep(1) line 21 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Do not ignore case distinctions in patterns and input data.  This is the default.  This option is  useful  for  passing  to  shell  scripts  that[m
-[7m Manual page grep(1) line 22 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              already use [1m-i[22m, to cancel its effects because the two options override each other.[m
-[7m Manual page grep(1) line 23 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 24 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-v[22m, [1m--invert-match[0m[m
-[7m Manual page grep(1) line 25 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Invert the sense of matching, to select non-matching lines.[m
-[7m Manual page grep(1) line 26 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 27 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-w[22m, [1m--word-regexp[0m[m
-[7m Manual page grep(1) line 28 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Select only those lines containing matches that form whole words.  The test is that the matching substring must either be at the beginning of the[m
-[7m Manual page grep(1) line 29 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              line, or preceded by a non-word constituent character.  Similarly, it must be either at the end of the line or followed by a non-word constituent[m
-[7m Manual page grep(1) line 30 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              character.  Word-constituent characters are letters, digits, and the underscore.  This option has no effect if [1m-x [22mis also specified.[m
-[7m Manual page grep(1) line 31 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 32 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-x[22m, [1m--line-regexp[0m[m
-[7m Manual page grep(1) line 33 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Select  only those matches that exactly match the whole line.  For a regular expression pattern, this is like parenthesizing the pattern and then[m
-[7m Manual page grep(1) line 34 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              surrounding it with [1m^ [22mand [1m$[22m.[m
-[7m Manual page grep(1) line 35 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 36 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K   [1mGeneral Output Control[0m[m
-[7m Manual page grep(1) line 37 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-c[22m, [1m--count[0m[m
-[7m Manual page grep(1) line 38 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Suppress normal output; instead print a count of matching lines for each input file.  With the [1m-v[22m, [1m--invert-match [22moption (see above), count  non-[m
-[7m Manual page grep(1) line 39 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              matching lines.[m
-[7m Manual page grep(1) line 40 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 41 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m--color[22m[[1m=[4m[22mWHEN[24m], [1m--colour[22m[[1m=[4m[22mWHEN[24m][m
-[7m Manual page grep(1) line 42 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Surround  the  matched (non-empty) strings, matching lines, context lines, file names, line numbers, byte offsets, and separators (for fields and[m
-[7m Manual page grep(1) line 43 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              groups of context lines) with escape sequences to display them in color on the terminal.  The colors are  defined  by  the  environment  variable[m
-[7m Manual page grep(1) line 44 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              [1mGREP_COLORS[22m.  [4mWHEN[24m is [1mnever[22m, [1malways[22m, or [1mauto[22m.[m
-[7m Manual page grep(1) line 45 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 46 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-L[22m, [1m--files-without-match[0m[m
-[7m Manual page grep(1) line 47 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Suppress normal output; instead print the name of each input file from which no output would normally have been printed.[m
-[7m Manual page grep(1) line 48 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 49 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-l[22m, [1m--files-with-matches[0m[m
-[7m Manual page grep(1) line 50 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Suppress  normal  output; instead print the name of each input file from which output would normally have been printed.  Scanning each input file[m
-[7m Manual page grep(1) line 51 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              stops upon first match.[m
-[7m Manual page grep(1) line 52 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 53 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-m [4m[22mNUM[24m, [1m--max-count=[4m[22mNUM[0m[m
-[7m Manual page grep(1) line 54 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Stop reading a file after [4mNUM[24m matching lines.  If [4mNUM[24m is zero, [1mgrep [22mstops right away without reading input.  A [4mNUM[24m of -1 is treated  as  infinity[m
-[7m Manual page grep(1) line 55 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              and [1mgrep [22mdoes not stop; this is the default.  If the input is standard input from a regular file, and [4mNUM[24m matching lines are output, [1mgrep [22mensures[m
-[7m Manual page grep(1) line 56 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              that  the standard input is positioned to just after the last matching line before exiting, regardless of the presence of trailing context lines.[m
-[7m Manual page grep(1) line 57 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              This enables a calling process to resume a search.  When [1mgrep [22mstops after [4mNUM[24m matching lines, it outputs any trailing context lines.  When the [1m-c[0m[m
-[7m Manual page grep(1) line 58 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              or [1m--count [22moption is also used, [1mgrep [22mdoes not output a count greater than [4mNUM[24m.  When the [1m-v [22mor [1m--invert-match [22moption is  also  used,  [1mgrep  [22mstops[m
-[7m Manual page grep(1) line 59 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              after outputting [4mNUM[24m non-matching lines.[m
-[7m Manual page grep(1) line 60 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 61 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-o[22m, [1m--only-matching[0m[m
-[7m Manual page grep(1) line 62 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Print only the matched (non-empty) parts of a matching line, with each such part on a separate output line.[m
-[7m Manual page grep(1) line 63 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 64 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-q[22m, [1m--quiet[22m, [1m--silent[0m[m
-[7m Manual page grep(1) line 65 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Quiet;  do  not write anything to standard output.  Exit immediately with zero status if any match is found, even if an error was detected.  Also[m
-[7m Manual page grep(1) line 66 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              see the [1m-s [22mor [1m--no-messages [22moption.[m
-[7m Manual page grep(1) line 67 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 68 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-s[22m, [1m--no-messages[0m[m
-[7m Manual page grep(1) line 69 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Suppress error messages about nonexistent or unreadable files.[m
-[7m Manual page grep(1) line 70 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 71 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K   [1mOutput Line Prefix Control[0m[m
-[7m Manual page grep(1) line 72 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-b[22m, [1m--byte-offset[0m[m
-[7m Manual page grep(1) line 73 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Print the 0-based byte offset within the input file before each line of output.  If [1m-o [22m([1m--only-matching[22m) is specified, print the  offset  of  the[m
-[7m Manual page grep(1) line 74 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              matching part itself.[m
-[7m Manual page grep(1) line 75 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 76 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-H[22m, [1m--with-filename[0m[m
-[7m Manual page grep(1) line 77 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Print the file name for each match.  This is the default when there is more than one file to search.  This is a GNU extension.[m
-[7m Manual page grep(1) line 78 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 79 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-h[22m, [1m--no-filename[0m[m
-[7m Manual page grep(1) line 80 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Suppress the prefixing of file names on output.  This is the default when there is only one file (or only standard input) to search.[m
-[7m Manual page grep(1) line 81 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 82 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m--label=[4m[22mLABEL[0m[m
-[7m Manual page grep(1) line 83 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Display  input  actually  coming  from  standard  input as input coming from file [4mLABEL[24m.  This can be useful for commands that transform a file's[m
-[7m Manual page grep(1) line 84 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              contents before searching, e.g., [1mgzip -cd foo.gz | grep --label=foo -H 'some pattern'[22m.  See also the [1m-H [22moption.[m
-[7m Manual page grep(1) line 85 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 86 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-n[22m, [1m--line-number[0m[m
-[7m Manual page grep(1) line 87 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Prefix each line of output with the 1-based line number within its input file.[m
-[7m Manual page grep(1) line 88 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 89 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-T[22m, [1m--initial-tab[0m[m
-[7m Manual page grep(1) line 90 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Make sure that the first character of actual line content lies on a tab stop, so that the alignment of tabs looks normal.  This  is  useful  with[m
-[7m Manual page grep(1) line 91 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              options  that  prefix  their output to the actual content: [1m-H[22m,[1m-n[22m, and [1m-b[22m.  In order to improve the probability that lines from a single file will[m
-[7m Manual page grep(1) line 92 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              all start at the same column, this also causes the line number and byte offset (if present) to be printed in a minimum size field width.[m
-[7m Manual page grep(1) line 93 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 94 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-Z[22m, [1m--null[0m[m
-[7m Manual page grep(1) line 95 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Output a zero byte (the ASCII [1mNUL [22mcharacter) instead of the character that normally follows a file name.  For example, [1mgrep -lZ  [22moutputs  a  zero[m
-[7m Manual page grep(1) line 96 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              byte  after each file name instead of the usual newline.  This option makes the output unambiguous, even in the presence of file names containing[m
-[7m Manual page grep(1) line 97 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              unusual characters like newlines.  This option can be used with commands like [1mfind -print0[22m, [1mperl -0[22m, [1msort -z[22m, and [1mxargs -0 [22mto  process  arbitrary[m
-[7m Manual page grep(1) line 98 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              file names, even those that contain newline characters.[m
-[7m Manual page grep(1) line 99 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 100 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K   [1mContext Line Control[0m[m
-[7m Manual page grep(1) line 101 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-A [4m[22mNUM[24m, [1m--after-context=[4m[22mNUM[0m[m
-[7m Manual page grep(1) line 102 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Print  [4mNUM[24m lines of trailing context after matching lines.  Places a line containing a group separator ([1m--[22m) between contiguous groups of matches.[m
-[7m Manual page grep(1) line 103 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              With the [1m-o [22mor [1m--only-matching [22moption, this has no effect and a warning is given.[m
-[7m Manual page grep(1) line 104 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 105 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-B [4m[22mNUM[24m, [1m--before-context=[4m[22mNUM[0m[m
-[7m Manual page grep(1) line 106 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Print [4mNUM[24m lines of leading context before matching lines.  Places a line containing a group separator ([1m--[22m) between contiguous groups of  matches.[m
-[7m Manual page grep(1) line 107 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              With the [1m-o [22mor [1m--only-matching [22moption, this has no effect and a warning is given.[m
-[7m Manual page grep(1) line 108 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 109 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-C [4m[22mNUM[24m, [1m-[4m[22mNUM[24m, [1m--context=[4m[22mNUM[0m[m
-[7m Manual page grep(1) line 110 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Print  [4mNUM[24m  lines  of  output  context.   Places  a  line containing a group separator ([1m--[22m) between contiguous groups of matches.  With the [1m-o [22mor[m
-[7m Manual page grep(1) line 111 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              [1m--only-matching [22moption, this has no effect and a warning is given.[m
-[7m Manual page grep(1) line 112 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 113 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m--group-separator=[4m[22mSEP[0m[m
-[7m Manual page grep(1) line 114 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              When [1m-A[22m, [1m-B[22m, or [1m-C [22mare in use, print [4mSEP[24m instead of [1m-- [22mbetween groups of lines.[m
-[7m Manual page grep(1) line 115 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 116 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m--no-group-separator[0m[m
-[7m Manual page grep(1) line 117 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              When [1m-A[22m, [1m-B[22m, or [1m-C [22mare in use, do not print a separator between groups of lines.[m
-[7m Manual page grep(1) line 118 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 119 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K   [1mFile and Directory Selection[0m[m
-[7m Manual page grep(1) line 120 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-a[22m, [1m--text[0m[m
-[7m Manual page grep(1) line 121 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Process a binary file as if it were text; this is equivalent to the [1m--binary-files=text [22moption.[m
-[7m Manual page grep(1) line 122 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 123 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m--binary-files=[4m[22mTYPE[0m[m
-[7m Manual page grep(1) line 124 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              If a file's data or metadata indicate that the file contains binary data, assume that the file is of type [4mTYPE[24m.  Non-text bytes  indicate  binary[m
-[7m Manual page grep(1) line 125 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              data; these are either output bytes that are improperly encoded for the current locale, or null input bytes when the [1m-z [22moption is not given.[m
-[7m Manual page grep(1) line 126 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 127 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              By  default,  [4mTYPE[24m  is  [1mbinary[22m,  and  [1mgrep [22msuppresses output after null input binary data is discovered, and suppresses output lines that contain[m
-[7m Manual page grep(1) line 128 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              improperly encoded data.  When some output is suppressed, [1mgrep [22mfollows any output with a message to standard error  saying  that  a  binary  file[m
-[7m Manual page grep(1) line 129 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              matches.[m
-[7m Manual page grep(1) line 130 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 131 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              If  [4mTYPE[24m  is [1mwithout-match[22m, when [1mgrep [22mdiscovers null input binary data it assumes that the rest of the file does not match; this is equivalent to[m
-[7m Manual page grep(1) line 132 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              the [1m-I [22moption.[m
-[7m Manual page grep(1) line 133 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 134 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              If [4mTYPE[24m is [1mtext[22m, [1mgrep [22mprocesses a binary file as if it were text; this is equivalent to the [1m-a [22moption.[m
-[7m Manual page grep(1) line 135 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 136 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              When [4mtype[24m is [1mbinary[22m, [1mgrep [22mmay treat non-text bytes as line terminators even without the [1m-z [22moption.  This means choosing [1mbinary  [22mversus  [1mtext  [22mcan[m
-[7m Manual page grep(1) line 137 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              affect whether a pattern matches a file.  For example, when [4mtype[24m is [1mbinary [22mthe pattern [1mq$ might [22mmatch [1mq [22mimmediately followed by a null byte, even[m
-[7m Manual page grep(1) line 138 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              though this is not matched when [4mtype[24m is [1mtext[22m.  Conversely, when [4mtype[24m is [1mbinary [22mthe pattern [1m. [22m(period) might not match a null byte.[m
-[7m Manual page grep(1) line 139 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 140 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              [4mWarning:[24m  The  [1m-a  [22moption  might  output binary garbage, which can have nasty side effects if the output is a terminal and if the terminal driver[m
-[7m Manual page grep(1) line 141 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              interprets some of it as commands.  On the other hand, when reading files whose text encodings are unknown, it can be helpful to use [1m-a [22mor to set[m
-[7m Manual page grep(1) line 142 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              [1mLC_ALL='C' [22min the environment, in order to find more matches even if the matches are unsafe for direct display.[m
-[7m Manual page grep(1) line 143 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 144 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-D [4m[22mACTION[24m, [1m--devices=[4m[22mACTION[0m[m
-[7m Manual page grep(1) line 145 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              If an input file is a device, FIFO or socket, use [4mACTION[24m to process it.  By default, [4mACTION[24m is [1mread[22m, which means that devices are read just as if[m
-[7m Manual page grep(1) line 146 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              they were ordinary files.  If [4mACTION[24m is [1mskip[22m, devices are silently skipped.[m
-[7m Manual page grep(1) line 147 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 148 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-d [4m[22mACTION[24m, [1m--directories=[4m[22mACTION[0m[m
-[7m Manual page grep(1) line 149 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              If an input file is a directory, use [4mACTION[24m to process it.  By default, [4mACTION[24m is [1mread[22m, i.e., read directories just  as  if  they  were  ordinary[m
-[7m Manual page grep(1) line 150 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              files.  If [4mACTION[24m is [1mskip[22m, silently skip directories.  If [4mACTION[24m is [1mrecurse[22m, read all files under each directory, recursively, following symbolic[m
-[7m Manual page grep(1) line 151 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              links only if they are on the command line.  This is equivalent to the [1m-r [22moption.[m
-[7m Manual page grep(1) line 152 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 153 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m--exclude=[4m[22mGLOB[0m[m
-[7m Manual page grep(1) line 154 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Skip  any command-line file with a name suffix that matches the pattern [4mGLOB[24m, using wildcard matching; a name suffix is either the whole name, or[m
-[7m Manual page grep(1) line 155 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              a trailing part that starts with a non-slash character immediately after a slash ([1m/[22m) in the name.  When searching recursively, skip  any  subfile[m
-[7m Manual page grep(1) line 156 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              whose  base  name matches [4mGLOB[24m; the base name is the part after the last slash.  A pattern can use [1m*[22m, [1m?[22m, and [1m[[22m...[1m] [22mas wildcards, and [1m\ [22mto quote a[m
-[7m Manual page grep(1) line 157 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              wildcard or backslash character literally.[m
-[7m Manual page grep(1) line 158 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 159 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m--exclude-from=[4m[22mFILE[0m[m
-[7m Manual page grep(1) line 160 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Skip files whose base name matches any of the file-name globs read from [4mFILE[24m (using wildcard matching as described under [1m--exclude[22m).[m
-[7m Manual page grep(1) line 161 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 162 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m--exclude-dir=[4m[22mGLOB[0m[m
-[7m Manual page grep(1) line 163 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Skip any command-line directory with a name suffix that matches the pattern [4mGLOB[24m.  When searching recursively, skip any subdirectory  whose  base[m
-[7m Manual page grep(1) line 164 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              name matches [4mGLOB[24m.  Ignore any redundant trailing slashes in [4mGLOB[24m.[m
-[7m Manual page grep(1) line 165 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 166 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-I     [22mProcess a binary file as if it did not contain matching data; this is equivalent to the [1m--binary-files=without-match [22moption.[m
-[7m Manual page grep(1) line 167 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 168 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m--include=[4m[22mGLOB[0m[m
-[7m Manual page grep(1) line 169 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Search  only files whose base name matches [4mGLOB[24m (using wildcard matching as described under [1m--exclude[22m).  If contradictory [1m--include [22mand [1m--exclude[0m[m
-[7m Manual page grep(1) line 170 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              options are given, the last matching one wins.  If no [1m--include [22mor [1m--exclude [22moptions match, a file is included unless the first  such  option  is[m
-[7m Manual page grep(1) line 171 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              [1m--include[22m.[m
-[7m Manual page grep(1) line 172 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 173 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-r[22m, [1m--recursive[0m[m
-[7m Manual page grep(1) line 174 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Read all files under each directory, recursively, following symbolic links only if they are on the command line.  Note that if no file operand is[m
-[7m Manual page grep(1) line 175 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              given, [1mgrep [22msearches the working directory.  This is equivalent to the [1m-d recurse [22moption.[m
-[7m Manual page grep(1) line 176 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 177 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-R[22m, [1m--dereference-recursive[0m[m
-[7m Manual page grep(1) line 178 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Read all files under each directory, recursively.  Follow all symbolic links, unlike [1m-r[22m.[m
-[7m Manual page grep(1) line 179 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
-[7m Manual page grep(1) line 180 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K   [1mOther Options[0m[m
-[7m Manual page grep(1) line 181 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m--line-buffered[0m[m
-[7m Manual page grep(1) line 182 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K              Use line buffering on output.  This can cause a performance penalty.[m
-[7m Manual page grep(1) line 183 (press h for help or q to quit)[27m[K[K[?1l>[?1049l[23;0;0t]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ top
-[?2004l]133;C\]666;vte.shell.preexec!\[?1h=[?25l[H[2J(B[mtop - 13:16:35 up  6:07,  1 user,  load average: 0.00, 0.06, 0.08(B[m[39;49m(B[m[39;49m[K
-Tasks:(B[m[39;49m[1m 251 (B[m[39;49mtotal,(B[m[39;49m[1m   1 (B[m[39;49mrunning,(B[m[39;49m[1m 250 (B[m[39;49msleeping,(B[m[39;49m[1m   0 (B[m[39;49mstopped,(B[m[39;49m[1m   0 (B[m[39;49mzombie(B[m[39;49m(B[m[39;49m[K
-%Cpu(s):(B[m[39;49m[1m 12.7 (B[m[39;49mus,(B[m[39;49m[1m  9.1 (B[m[39;49msy,(B[m[39;49m[1m  0.0 (B[m[39;49mni,(B[m[39;49m[1m 78.2 (B[m[39;49mid,(B[m[39;49m[1m  0.0 (B[m[39;49mwa,(B[m[39;49m[1m  0.0 (B[m[39;49mhi,(B[m[39;49m[1m  0.0 (B[m[39;49msi,(B[m[39;49m[1m  0.0 (B[m[39;49mst(B[m[39;49m(B[m (B[m[39;49m(B[m[39;49m[K
-MiB Mem :(B[m[39;49m[1m   7309.9 (B[m[39;49mtotal,(B[m[39;49m[1m    291.5 (B[m[39;49mfree,(B[m[39;49m[1m   3450.2 (B[m[39;49mused,(B[m[39;49m[1m   4159.1 (B[m[39;49mbuff/cache(B[m[39;49m(B[m (B[m[39;49m(B[m    (B[m[39;49m(B[m[39;49m[K
-MiB Swap:(B[m[39;49m[1m   4096.0 (B[m[39;49mtotal,(B[m[39;49m[1m   4095.3 (B[m[39;49mfree,(B[m[39;49m[1m      0.7 (B[m[39;49mused.(B[m[39;49m[1m   3859.7 (B[m[39;49mavail Mem (B[m[39;49m(B[m[39;49m[K
-[K
-[7m    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND                                                                                  (B[m[39;49m[K
-(B[m   5893 paul-ub+  20   0 4952436 258360 145452 S  30.8   3.5   5:09.97 gnome-shell                                                                              (B[m[39;49m[K
-(B[m[1m  17393 paul-ub+  20   0   13408   5848   3712 R  15.4   0.1   0:00.05 top                                                                                      (B[m[39;49m[K
-(B[m   7247 paul-ub+  20   0 1565976 126600 100344 S   7.7   1.7   2:58.62 ptyxis                                                                                   (B[m[39;49m[K
-(B[m  16432 root      20   0       0      0      0 I   7.7   0.0   0:01.56 kworker/0:2-i915-unordered                                                               (B[m[39;49m[K
-(B[m      1 root      20   0   26708  17480  11200 S   0.0   0.2   0:15.73 systemd                                                                                  (B[m[39;49m[K
-(B[m      2 root      20   0       0      0      0 S   0.0   0.0   0:00.01 kthreadd                                                                                 (B[m[39;49m[K
-(B[m      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release                                                                   (B[m[39;49m[K
-(B[m      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_gp                                                                         (B[m[39;49m[K
-(B[m      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-sync_wq                                                                        (B[m[39;49m[K
-(B[m      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-kvfree_rcu_reclaim                                                             (B[m[39;49m[K
-(B[m      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_flushwq                                                                   (B[m[39;49m[K
-(B[m      8 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns                                                                          (B[m[39;49m[K
-(B[m     10 root       0 -20       0      0      0 I   0.0   0.0   0:01.30 kworker/0:0H-i915_cleanup                                                                (B[m[39;49m[K
-(B[m     13 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_percpu_wq                                                                   (B[m[39;49m[K
-(B[m     14 root      20   0       0      0      0 S   0.0   0.0   0:00.38 ksoftirqd/0                                                                              (B[m[39;49m[K
-(B[m     15 root      20   0       0      0      0 I   0.0   0.0   0:03.50 rcu_preempt                                                                              (B[m[39;49m[K
-(B[m     16 root      20   0       0      0      0 S   0.0   0.0   0:00.00 rcu_exp_par_gp_kthread_worker/0                                                          (B[m[39;49m[K
-(B[m     17 root      20   0       0      0      0 S   0.0   0.0   0:00.02 rcu_exp_gp_kthread_worker                                                                (B[m[39;49m[K
-(B[m     18 root      rt   0       0      0      0 S   0.0   0.0   0:00.13 migration/0                                                                              (B[m[39;49m[K
-(B[m     19 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kprobe-optimizer                                                                         (B[m[39;49m[K
-(B[m     20 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 idle_inject/0                                                                            (B[m[39;49m[K
-(B[m     21 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/0                                                                                  (B[m[39;49m[K
-(B[m     22 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/1                                                                                  (B[m[39;49m[K
-(B[m     23 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 idle_inject/1                                                                            (B[m[39;49m[K
-(B[m     24 root      rt   0       0      0      0 S   0.0   0.0   0:00.12 migration/1                                                                              (B[m[39;49m[K
-(B[m     25 root      20   0       0      0      0 S   0.0   0.0   0:00.08 ksoftirqd/1                                                                              (B[m[39;49m[K
-(B[m     27 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/1:0H-kblockd                                                                     (B[m[39;49m[K
-(B[m     28 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/2                                                                                  (B[m[39;49m[K
-(B[m     29 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 idle_inject/2                                                                            (B[m[39;49m[K
-(B[m     30 root      rt   0       0      0      0 S   0.0   0.0   0:00.12 migration/2                                                                              (B[m[39;49m[K[H(B[mtop - 13:16:38 up  6:07,  1 user,  load average: 0.00, 0.06, 0.08(B[m[39;49m(B[m[39;49m[K
-
-%Cpu(s):(B[m[39;49m[1m  3.9 (B[m[39;49mus,(B[m[39;49m[1m  2.2 (B[m[39;49msy,(B[m[39;49m[1m  0.0 (B[m[39;49mni,(B[m[39;49m[1m 93.8 (B[m[39;49mid,(B[m[39;49m[1m  0.0 (B[m[39;49mwa,(B[m[39;49m[1m  0.0 (B[m[39;49mhi,(B[m[39;49m[1m  0.1 (B[m[39;49msi,(B[m[39;49m[1m  0.0 (B[m[39;49mst(B[m[39;49m(B[m (B[m[39;49m(B[m[39;49m[K
-MiB Mem :(B[m[39;49m[1m   7309.9 (B[m[39;49mtotal,(B[m[39;49m[1m    292.5 (B[m[39;49mfree,(B[m[39;49m[1m   3449.0 (B[m[39;49mused,(B[m[39;49m[1m   4159.3 (B[m[39;49mbuff/cache(B[m[39;49m(B[m (B[m[39;49m(B[m    (B[m[39;49m(B[m[39;49m[K
-MiB Swap:(B[m[39;49m[1m   4096.0 (B[m[39;49mtotal,(B[m[39;49m[1m   4095.3 (B[m[39;49mfree,(B[m[39;49m[1m      0.7 (B[m[39;49mused.(B[m[39;49m[1m   3860.9 (B[m[39;49mavail Mem (B[m[39;49m(B[m[39;49m[K
-[K
-
-(B[m   5893 paul-ub+  20   0 4952436 258360 145452 S  13.9   3.5   5:10.39 gnome-shell                                                                              (B[m[39;49m[K
-(B[m   7247 paul-ub+  20   0 1566240 126712 100344 S   6.3   1.7   2:58.81 ptyxis                                                                                   (B[m[39;49m[K
-(B[m  14859 paul-ub+  20   0   52.9g 172004 111276 S   1.0   2.3   0:59.18 msedge                                                                                   (B[m[39;49m[K
-(B[m[1m  17393 paul-ub+  20   0   13408   6204   4052 R   1.0   0.1   0:00.08 top                                                                                      (B[m[39;49m[K
-(B[m     81 root       0 -20       0      0      0 I   0.7   0.0   0:07.64 kworker/u17:0-i915_flip                                                                  (B[m[39;49m[K
-(B[m   7149 paul-ub+  20   0 1420932  90008  23488 S   0.7   1.2   2:29.05 onedrive                                                                                 (B[m[39;49m[K
-(B[m    346 root       0 -20       0      0      0 I   0.3   0.0   0:00.49 kworker/2:1H-i915_cleanup                                                                (B[m[39;49m[K
-(B[m   6044 paul-ub+  20   0  393604  10976   9624 S   0.3   0.1   0:01.05 gsd-housekeepin                                                                          (B[m[39;49m[K
-(B[m  14866 paul-ub+  20   0   52.5g 129172  97844 S   0.3   1.7   0:30.33 msedge                                                                                   (B[m[39;49m[K
-(B[m  16182 root      20   0       0      0      0 I   0.3   0.0   0:00.41 kworker/1:0-i915-unordered                                                               (B[m[39;49m[K
-(B[m  16432 root      20   0       0      0      0 I   0.3   0.0   0:01.57 kworker/0:2-i915-unordered                                                               (B[m[39;49m[K
-(B[m      1 root      20   0   26708  17480  11200 S   0.0   0.2   0:15.73 systemd                                                                                  (B[m[39;49m[K
-(B[m      2 root      20   0       0      0      0 S   0.0   0.0   0:00.01 kthreadd                                                                                 (B[m[39;49m[K
-(B[m      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release                                                                   (B[m[39;49m[K
-(B[m      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_gp                                                                         (B[m[39;49m[K
-(B[m      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-sync_wq                                                                        (B[m[39;49m[K
-(B[m      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-kvfree_rcu_reclaim                                                             (B[m[39;49m[K
-(B[m      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_flushwq                                                                   (B[m[39;49m[K
-(B[m      8 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns                                                                          (B[m[39;49m[K
-(B[m     10 root       0 -20       0      0      0 I   0.0   0.0   0:01.30 kworker/0:0H-i915_cleanup                                                                (B[m[39;49m[K
-(B[m     13 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_percpu_wq                                                                   (B[m[39;49m[K
-(B[m     14 root      20   0       0      0      0 S   0.0   0.0   0:00.38 ksoftirqd/0                                                                              (B[m[39;49m[K
-(B[m     15 root      20   0       0      0      0 I   0.0   0.0   0:03.50 rcu_preempt                                                                              (B[m[39;49m[K
-(B[m     16 root      20   0       0      0      0 S   0.0   0.0   0:00.00 rcu_exp_par_gp_kthread_worker/0                                                          (B[m[39;49m[K
-(B[m     17 root      20   0       0      0      0 S   0.0   0.0   0:00.02 rcu_exp_gp_kthread_worker                                                                (B[m[39;49m[K
-(B[m     18 root      rt   0       0      0      0 S   0.0   0.0   0:00.13 migration/0                                                                              (B[m[39;49m[K
-(B[m     19 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kprobe-optimizer                                                                         (B[m[39;49m[K
-(B[m     20 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 idle_inject/0                                                                            (B[m[39;49m[K
-(B[m     21 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/0                                                                                  (B[m[39;49m[K
-(B[m     22 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/1                                                                                  (B[m[39;49m[K[H(B[mtop - 13:16:41 up  6:08,  1 user,  load average: 0.00, 0.06, 0.08(B[m[39;49m(B[m[39;49m[K
-
-%Cpu(s):(B[m[39;49m[1m  1.0 (B[m[39;49mus,(B[m[39;49m[1m  0.5 (B[m[39;49msy,(B[m[39;49m[1m  0.0 (B[m[39;49mni,(B[m[39;49m[1m 98.3 (B[m[39;49mid,(B[m[39;49m[1m  0.2 (B[m[39;49mwa,(B[m[39;49m[1m  0.0 (B[m[39;49mhi,(B[m[39;49m[1m  0.0 (B[m[39;49msi,(B[m[39;49m[1m  0.0 (B[m[39;49mst(B[m[39;49m(B[m (B[m[39;49m(B[m[39;49m[K
-
-MiB Swap:(B[m[39;49m[1m   4096.0 (B[m[39;49mtotal,(B[m[39;49m[1m   4095.3 (B[m[39;49mfree,(B[m[39;49m[1m      0.7 (B[m[39;49mused.(B[m[39;49m[1m   3861.0 (B[m[39;49mavail Mem (B[m[39;49m(B[m[39;49m[K
-[K
-
-(B[m   5893 paul-ub+  20   0 4952436 258360 145452 S   1.3   3.5   5:10.43 gnome-shell                                                                              (B[m[39;49m[K
-(B[m   7149 paul-ub+  20   0 1420932  90008  23488 S   1.3   1.2   2:29.09 onedrive                                                                                 (B[m[39;49m[K
-(B[m   7247 paul-ub+  20   0 1566496 126880 100344 S   1.3   1.7   2:58.85 ptyxis                                                                                   (B[m[39;49m[K
-(B[m  14859 paul-ub+  20   0   52.9g 172004 111276 S   1.3   2.3   0:59.22 msedge                                                                                   (B[m[39;49m[K
-(B[m[1m  17393 paul-ub+  20   0   13408   6204   4052 R   0.7   0.1   0:00.10 top                                                                                      (B[m[39;49m[K
-(B[m   2180 message+  20   0   12172   8968   4668 S   0.3   0.1   0:12.43 dbus-daemon                                                                              (B[m[39;49m[K
-(B[m   2346 root      20   0  339460  22396  18892 S   0.3   0.3   0:07.25 NetworkManager                                                                           (B[m[39;49m[K
-(B[m  14866 paul-ub+  20   0   52.5g 129176  97844 S   0.3   1.7   0:30.34 msedge                                                                                   (B[m[39;49m[K
-(B[m  16432 root      20   0       0      0      0 I   0.3   0.0   0:01.58 kworker/0:2-events                                                                       (B[m[39;49m[K
-(B[m  16576 root      20   0       0      0      0 I   0.3   0.0   0:01.69 kworker/u16:24-events_unbound                                                            (B[m[39;49m[K
-(B[m      1 root      20   0   26708  17480  11200 S   0.0   0.2   0:15.73 systemd                                                                                  (B[m[39;49m[K
-(B[m      2 root      20   0       0      0      0 S   0.0   0.0   0:00.01 kthreadd                                                                                 (B[m[39;49m[K
-(B[m      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release                                                                   (B[m[39;49m[K
-(B[m      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_gp                                                                         (B[m[39;49m[K
-(B[m      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-sync_wq                                                                        (B[m[39;49m[K
-(B[m      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-kvfree_rcu_reclaim                                                             (B[m[39;49m[K
-(B[m      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_flushwq                                                                   (B[m[39;49m[K
-(B[m      8 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns                                                                          (B[m[39;49m[K
-(B[m     10 root       0 -20       0      0      0 I   0.0   0.0   0:01.30 kworker/0:0H-kblockd                                                                     (B[m[39;49m[K
-(B[m     13 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_percpu_wq                                                                   (B[m[39;49m[K
-(B[m     14 root      20   0       0      0      0 S   0.0   0.0   0:00.38 ksoftirqd/0                                                                              (B[m[39;49m[K
-(B[m     15 root      20   0       0      0      0 I   0.0   0.0   0:03.50 rcu_preempt                                                                              (B[m[39;49m[K
-(B[m     16 root      20   0       0      0      0 S   0.0   0.0   0:00.00 rcu_exp_par_gp_kthread_worker/0                                                          (B[m[39;49m[K
-(B[m     17 root      20   0       0      0      0 S   0.0   0.0   0:00.02 rcu_exp_gp_kthread_worker                                                                (B[m[39;49m[K
-(B[m     18 root      rt   0       0      0      0 S   0.0   0.0   0:00.13 migration/0                                                                              (B[m[39;49m[K
-(B[m     19 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kprobe-optimizer                                                                         (B[m[39;49m[K
-(B[m     20 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 idle_inject/0                                                                            (B[m[39;49m[K
-(B[m     21 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/0                                                                                  (B[m[39;49m[K
-(B[m     22 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/1                                                                                  (B[m[39;49m[K
-(B[m     23 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 idle_inject/1                                                                            (B[m[39;49m[K[H(B[mtop - 13:16:44 up  6:08,  1 user,  load average: 0.00, 0.06, 0.08(B[m[39;49m(B[m[39;49m[K
-
-%Cpu(s):(B[m[39;49m[1m  0.8 (B[m[39;49mus,(B[m[39;49m[1m  0.4 (B[m[39;49msy,(B[m[39;49m[1m  0.0 (B[m[39;49mni,(B[m[39;49m[1m 98.7 (B[m[39;49mid,(B[m[39;49m[1m  0.2 (B[m[39;49mwa,(B[m[39;49m[1m  0.0 (B[m[39;49mhi,(B[m[39;49m[1m  0.0 (B[m[39;49msi,(B[m[39;49m[1m  0.0 (B[m[39;49mst(B[m[39;49m(B[m (B[m[39;49m(B[m[39;49m[K
-MiB Mem :(B[m[39;49m[1m   7309.9 (B[m[39;49mtotal,(B[m[39;49m[1m    295.0 (B[m[39;49mfree,(B[m[39;49m[1m   3446.4 (B[m[39;49mused,(B[m[39;49m[1m   4159.3 (B[m[39;49mbuff/cache(B[m[39;49m(B[m (B[m[39;49m(B[m    (B[m[39;49m(B[m[39;49m[K
-MiB Swap:(B[m[39;49m[1m   4096.0 (B[m[39;49mtotal,(B[m[39;49m[1m   4095.3 (B[m[39;49mfree,(B[m[39;49m[1m      0.7 (B[m[39;49mused.(B[m[39;49m[1m   3863.5 (B[m[39;49mavail Mem (B[m[39;49m(B[m[39;49m[K
-[K
-
-(B[m   7247 paul-ub+  20   0 1566496 126880 100344 S   1.0   1.7   2:58.88 ptyxis                                                                                   (B[m[39;49m[K
-(B[m  14859 paul-ub+  20   0   52.9g 172004 111276 S   1.0   2.3   0:59.25 msedge                                                                                   (B[m[39;49m[K
-(B[m[1m  17393 paul-ub+  20   0   13408   6204   4052 R   1.0   0.1   0:00.13 top                                                                                      (B[m[39;49m[K
-(B[m     10 root       0 -20       0      0      0 I   0.3   0.0   0:01.31 kworker/0:0H-kblockd                                                                     (B[m[39;49m[K
-(B[m   2204 polkitd   20   0  389340  12180   8220 S   0.3   0.2   0:01.72 polkitd                                                                                  (B[m[39;49m[K
-(B[m   5893 paul-ub+  20   0 4952436 258360 145452 S   0.3   3.5   5:10.44 gnome-shell                                                                              (B[m[39;49m[K
-(B[m   6218 geoclue   20   0 1940612  27580  16648 S   0.3   0.4   0:03.65 geoclue                                                                                  (B[m[39;49m[K
-(B[m   7149 paul-ub+  20   0 1420932  90008  23488 S   0.3   1.2   2:29.10 onedrive                                                                                 (B[m[39;49m[K
-(B[m  14806 paul-ub+  20   0   53.2g 430956 335112 S   0.3   5.8   0:50.21 msedge                                                                                   (B[m[39;49m[K
-(B[m  14866 paul-ub+  20   0   52.5g 129176  97844 S   0.3   1.7   0:30.35 msedge                                                                                   (B[m[39;49m[K
-(B[m  14967 paul-ub+  20   0 1448.1g 286292 126864 S   0.3   3.8   0:36.27 msedge                                                                                   (B[m[39;49m[K
-(B[m  15499 paul-ub+  20   0 2092300 583256 309576 S   0.3   7.8   0:22.32 soffice.bin                                                                              (B[m[39;49m[K
-(B[m  17281 root      20   0       0      0      0 I   0.3   0.0   0:00.27 kworker/u16:1-events_unbound                                                             (B[m[39;49m[K
-(B[m      1 root      20   0   26708  17480  11200 S   0.0   0.2   0:15.73 systemd                                                                                  (B[m[39;49m[K
-(B[m      2 root      20   0       0      0      0 S   0.0   0.0   0:00.01 kthreadd                                                                                 (B[m[39;49m[K
-(B[m      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release                                                                   (B[m[39;49m[K
-(B[m      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_gp                                                                         (B[m[39;49m[K
-(B[m      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-sync_wq                                                                        (B[m[39;49m[K
-(B[m      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-kvfree_rcu_reclaim                                                             (B[m[39;49m[K
-(B[m      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_flushwq                                                                   (B[m[39;49m[K
-(B[m      8 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns                                                                          (B[m[39;49m[K
-(B[m     13 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_percpu_wq                                                                   (B[m[39;49m[K
-(B[m     14 root      20   0       0      0      0 S   0.0   0.0   0:00.38 ksoftirqd/0                                                                              (B[m[39;49m[K
-(B[m     15 root      20   0       0      0      0 I   0.0   0.0   0:03.50 rcu_preempt                                                                              (B[m[39;49m[K
-(B[m     16 root      20   0       0      0      0 S   0.0   0.0   0:00.00 rcu_exp_par_gp_kthread_worker/0                                                          (B[m[39;49m[K
-(B[m     17 root      20   0       0      0      0 S   0.0   0.0   0:00.02 rcu_exp_gp_kthread_worker                                                                (B[m[39;49m[K
-(B[m     18 root      rt   0       0      0      0 S   0.0   0.0   0:00.13 migration/0                                                                              (B[m[39;49m[K
-(B[m     19 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kprobe-optimizer                                                                         (B[m[39;49m[K
-(B[m     20 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 idle_inject/0                                                                            (B[m[39;49m[K
-(B[m     21 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/0                                                                                  (B[m[39;49m[K[H(B[mtop - 13:16:47 up  6:08,  1 user,  load average: 0.00, 0.06, 0.08(B[m[39;49m(B[m[39;49m[K
-
-%Cpu(s):(B[m[39;49m[1m  1.4 (B[m[39;49mus,(B[m[39;49m[1m  0.7 (B[m[39;49msy,(B[m[39;49m[1m  0.0 (B[m[39;49mni,(B[m[39;49m[1m 97.8 (B[m[39;49mid,(B[m[39;49m[1m  0.2 (B[m[39;49mwa,(B[m[39;49m[1m  0.0 (B[m[39;49mhi,(B[m[39;49m[1m  0.0 (B[m[39;49msi,(B[m[39;49m[1m  0.0 (B[m[39;49mst(B[m[39;49m(B[m (B[m[39;49m(B[m[39;49m[K
-MiB Mem :(B[m[39;49m[1m   7309.9 (B[m[39;49mtotal,(B[m[39;49m[1m    291.3 (B[m[39;49mfree,(B[m[39;49m[1m   3450.1 (B[m[39;49mused,(B[m[39;49m[1m   4159.3 (B[m[39;49mbuff/cache(B[m[39;49m(B[m (B[m[39;49m(B[m    (B[m[39;49m(B[m[39;49m[K
-MiB Swap:(B[m[39;49m[1m   4096.0 (B[m[39;49mtotal,(B[m[39;49m[1m   4095.3 (B[m[39;49mfree,(B[m[39;49m[1m      0.7 (B[m[39;49mused.(B[m[39;49m[1m   3859.8 (B[m[39;49mavail Mem (B[m[39;49m(B[m[39;49m[K
-[K
-
-(B[m   5893 paul-ub+  20   0 4952436 258356 145452 S   2.3   3.5   5:10.51 gnome-shell                                                                              (B[m[39;49m[K
-(B[m   7149 paul-ub+  20   0 1420932  90008  23488 S   1.3   1.2   2:29.14 onedrive                                                                                 (B[m[39;49m[K
-(B[m  14859 paul-ub+  20   0   52.9g 172004 111276 S   1.3   2.3   0:59.29 msedge                                                                                   (B[m[39;49m[K
-(B[m  14967 paul-ub+  20   0 1448.1g 290128 126864 S   1.3   3.9   0:36.31 msedge                                                                                   (B[m[39;49m[K
-(B[m   7247 paul-ub+  20   0 1566496 126880 100344 S   0.7   1.7   2:58.90 ptyxis                                                                                   (B[m[39;49m[K
-(B[m  14866 paul-ub+  20   0   52.5g 129176  97844 S   0.7   1.7   0:30.37 msedge                                                                                   (B[m[39;49m[K
-(B[m[1m  17393 paul-ub+  20   0   13408   6204   4052 R   0.7   0.1   0:00.15 top                                                                                      (B[m[39;49m[K
-(B[m   7255 paul-ub+  20   0  240020   7828   7116 S   0.3   0.1   0:06.72 ptyxis-agent                                                                             (B[m[39;49m[K
-(B[m  14806 paul-ub+  20   0   53.2g 430936 335112 S   0.3   5.8   0:50.22 msedge                                                                                   (B[m[39;49m[K
-(B[m  16566 root      20   0       0      0      0 I   0.3   0.0   0:01.33 kworker/u16:14-events_unbound                                                            (B[m[39;49m[K
-(B[m      1 root      20   0   26708  17480  11200 S   0.0   0.2   0:15.73 systemd                                                                                  (B[m[39;49m[K
-(B[m      2 root      20   0       0      0      0 S   0.0   0.0   0:00.01 kthreadd                                                                                 (B[m[39;49m[K
-(B[m      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release                                                                   (B[m[39;49m[K
-(B[m      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_gp                                                                         (B[m[39;49m[K
-(B[m      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-sync_wq                                                                        (B[m[39;49m[K
-(B[m      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-kvfree_rcu_reclaim                                                             (B[m[39;49m[K
-(B[m      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_flushwq                                                                   (B[m[39;49m[K
-(B[m      8 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns                                                                          (B[m[39;49m[K
-(B[m     10 root       0 -20       0      0      0 I   0.0   0.0   0:01.31 kworker/0:0H-kblockd                                                                     (B[m[39;49m[K
-(B[m     13 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_percpu_wq                                                                   (B[m[39;49m[K
-(B[m     14 root      20   0       0      0      0 S   0.0   0.0   0:00.38 ksoftirqd/0                                                                              (B[m[39;49m[K
-(B[m     15 root      20   0       0      0      0 I   0.0   0.0   0:03.50 rcu_preempt                                                                              (B[m[39;49m[K
-(B[m     16 root      20   0       0      0      0 S   0.0   0.0   0:00.00 rcu_exp_par_gp_kthread_worker/0                                                          (B[m[39;49m[K
-(B[m     17 root      20   0       0      0      0 S   0.0   0.0   0:00.02 rcu_exp_gp_kthread_worker                                                                (B[m[39;49m[K
-(B[m     18 root      rt   0       0      0      0 S   0.0   0.0   0:00.13 migration/0                                                                              (B[m[39;49m[K
-(B[m     19 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kprobe-optimizer                                                                         (B[m[39;49m[K
-(B[m     20 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 idle_inject/0                                                                            (B[m[39;49m[K
-(B[m     21 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/0                                                                                  (B[m[39;49m[K
-(B[m     22 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/1                                                                                  (B[m[39;49m[K
-(B[m     23 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 idle_inject/1                                                                            (B[m[39;49m[K[H(B[mtop - 13:16:50 up  6:08,  1 user,  load average: 0.00, 0.06, 0.08(B[m[39;49m(B[m[39;49m[K
-
-%Cpu(s):(B[m[39;49m[1m  0.9 (B[m[39;49mus,(B[m[39;49m[1m  0.5 (B[m[39;49msy,(B[m[39;49m[1m  0.0 (B[m[39;49mni,(B[m[39;49m[1m 98.4 (B[m[39;49mid,(B[m[39;49m[1m  0.2 (B[m[39;49mwa,(B[m[39;49m[1m  0.0 (B[m[39;49mhi,(B[m[39;49m[1m  0.0 (B[m[39;49msi,(B[m[39;49m[1m  0.0 (B[m[39;49mst(B[m[39;49m(B[m (B[m[39;49m(B[m[39;49m[K
-MiB Mem :(B[m[39;49m[1m   7309.9 (B[m[39;49mtotal,(B[m[39;49m[1m    293.1 (B[m[39;49mfree,(B[m[39;49m[1m   3448.3 (B[m[39;49mused,(B[m[39;49m[1m   4159.3 (B[m[39;49mbuff/cache(B[m[39;49m(B[m (B[m[39;49m(B[m    (B[m[39;49m(B[m[39;49m[K
-MiB Swap:(B[m[39;49m[1m   4096.0 (B[m[39;49mtotal,(B[m[39;49m[1m   4095.3 (B[m[39;49mfree,(B[m[39;49m[1m      0.7 (B[m[39;49mused.(B[m[39;49m[1m   3861.6 (B[m[39;49mavail Mem (B[m[39;49m(B[m[39;49m[K
-[K
-
-(B[m  14859 paul-ub+  20   0   52.9g 172004 111276 S   1.3   2.3   0:59.33 msedge                                                                                   (B[m[39;49m[K
-(B[m   7247 paul-ub+  20   0 1566496 126880 100344 S   1.0   1.7   2:58.93 ptyxis                                                                                   (B[m[39;49m[K
-(B[m   7149 paul-ub+  20   0 1420932  90008  23488 S   0.7   1.2   2:29.16 onedrive                                                                                 (B[m[39;49m[K
-(B[m  14806 paul-ub+  20   0   53.2g 430864 335040 S   0.7   5.8   0:50.24 msedge                                                                                   (B[m[39;49m[K
-(B[m  14866 paul-ub+  20   0   52.5g 129192  97844 S   0.7   1.7   0:30.39 msedge                                                                                   (B[m[39;49m[K
-(B[m  14917 paul-ub+  20   0 1450.1g 393672 144880 S   0.7   5.3   0:57.79 msedge                                                                                   (B[m[39;49m[K
-(B[m[1m  17393 paul-ub+  20   0   13408   6204   4052 R   0.7   0.1   0:00.17 top                                                                                      (B[m[39;49m[K
-(B[m     15 root      20   0       0      0      0 I   0.3   0.0   0:03.51 rcu_preempt                                                                              (B[m[39;49m[K
-(B[m   5893 paul-ub+  20   0 4952436 258356 145452 S   0.3   3.5   5:10.52 gnome-shell                                                                              (B[m[39;49m[K
-(B[m  14967 paul-ub+  20   0 1448.1g 290132 126864 S   0.3   3.9   0:36.32 msedge                                                                                   (B[m[39;49m[K
-
-
-
-
-
-
-
-
-
-
-
-(B[m     16 root      20   0       0      0      0 S   0.0   0.0   0:00.00 rcu_exp_par_gp_kthread_worker/0                                                          (B[m[39;49m[K
-(B[m     17 root      20   0       0      0      0 S   0.0   0.0   0:00.02 rcu_exp_gp_kthread_worker                                                                (B[m[39;49m[K
-(B[m     18 root      rt   0       0      0      0 S   0.0   0.0   0:00.13 migration/0                                                                              (B[m[39;49m[K
-(B[m     19 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kprobe-optimizer                                                                         (B[m[39;49m[K
-(B[m     20 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 idle_inject/0                                                                            (B[m[39;49m[K
-(B[m     21 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/0                                                                                  (B[m[39;49m[K
-(B[m     22 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/1                                                                                  (B[m[39;49m[K
-(B[m     23 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 idle_inject/1                                                                            (B[m[39;49m[K
-(B[m     24 root      rt   0       0      0      0 S   0.0   0.0   0:00.12 migration/1                                                                              (B[m[39;49m[K[H(B[mtop - 13:16:54 up  6:08,  1 user,  load average: 0.00, 0.06, 0.08(B[m[39;49m(B[m[39;49m[K
-Tasks:(B[m[39;49m[1m 254 (B[m[39;49mtotal,(B[m[39;49m[1m   1 (B[m[39;49mrunning,(B[m[39;49m[1m 253 (B[m[39;49msleeping,(B[m[39;49m[1m   0 (B[m[39;49mstopped,(B[m[39;49m[1m   0 (B[m[39;49mzombie(B[m[39;49m(B[m[39;49m[K
-%Cpu(s):(B[m[39;49m[1m  1.0 (B[m[39;49mus,(B[m[39;49m[1m  0.8 (B[m[39;49msy,(B[m[39;49m[1m  0.0 (B[m[39;49mni,(B[m[39;49m[1m 98.0 (B[m[39;49mid,(B[m[39;49m[1m  0.2 (B[m[39;49mwa,(B[m[39;49m[1m  0.0 (B[m[39;49mhi,(B[m[39;49m[1m  0.0 (B[m[39;49msi,(B[m[39;49m[1m  0.0 (B[m[39;49mst(B[m[39;49m(B[m (B[m[39;49m(B[m[39;49m[K
-MiB Mem :(B[m[39;49m[1m   7309.9 (B[m[39;49mtotal,(B[m[39;49m[1m    293.7 (B[m[39;49mfree,(B[m[39;49m[1m   3447.7 (B[m[39;49mused,(B[m[39;49m[1m   4159.3 (B[m[39;49mbuff/cache(B[m[39;49m(B[m (B[m[39;49m(B[m    (B[m[39;49m(B[m[39;49m[K
-MiB Swap:(B[m[39;49m[1m   4096.0 (B[m[39;49mtotal,(B[m[39;49m[1m   4095.3 (B[m[39;49mfree,(B[m[39;49m[1m      0.7 (B[m[39;49mused.(B[m[39;49m[1m   3862.2 (B[m[39;49mavail Mem (B[m[39;49m(B[m[39;49m[K
-[K
-
-(B[m   5893 paul-ub+  20   0 4952444 258508 145452 S   2.0   3.5   5:10.58 gnome-shell                                                                              (B[m[39;49m[K
-(B[m  14859 paul-ub+  20   0   52.9g 172004 111276 S   1.0   2.3   0:59.36 msedge                                                                                   (B[m[39;49m[K
-(B[m   7149 paul-ub+  20   0 1420932  90008  23488 S   0.7   1.2   2:29.18 onedrive                                                                                 (B[m[39;49m[K
-(B[m   7247 paul-ub+  20   0 1566496 126880 100344 S   0.7   1.7   2:58.95 ptyxis                                                                                   (B[m[39;49m[K
-(B[m[1m  17393 paul-ub+  20   0   13408   6204   4052 R   0.7   0.1   0:00.19 top                                                                                      (B[m[39;49m[K
-(B[m  17400 paul-ub+  20   0  301968  17356  14980 S   0.7   0.2   0:00.02 glycin-svg                                                                               (B[m[39;49m[K
-(B[m     81 root       0 -20       0      0      0 I   0.3   0.0   0:07.65 kworker/u17:0-i915_flip                                                                  (B[m[39;49m[K
-(B[m    976 systemd+  20   0   16808   7424   6376 S   0.3   0.1   0:08.47 systemd-oomd                                                                             (B[m[39;49m[K
-(B[m   3781 root      20   0  321508  11392   9204 S   0.3   0.2   0:04.75 upowerd                                                                                  (B[m[39;49m[K
-(B[m   5451 paul-ub+  20   0   10472   7268   4668 S   0.3   0.1   0:04.28 dbus-daemon                                                                              (B[m[39;49m[K
-(B[m   6452 paul-ub+  20   0  171452   7116   6480 S   0.3   0.1   0:00.18 gvfsd-metadata                                                                           (B[m[39;49m[K
-(B[m  16864 paul-ub+  20   0 3266068  74280  57812 S   0.3   1.0   0:01.26 gjs                                                                                      (B[m[39;49m[K
-(B[m  17281 root      20   0       0      0      0 I   0.3   0.0   0:00.28 kworker/u16:1-events_unbound                                                             (B[m[39;49m[K
-(B[m      1 root      20   0   26708  17480  11200 S   0.0   0.2   0:15.73 systemd                                                                                  (B[m[39;49m[K
-(B[m      2 root      20   0       0      0      0 S   0.0   0.0   0:00.01 kthreadd                                                                                 (B[m[39;49m[K
-(B[m      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release                                                                   (B[m[39;49m[K
-(B[m      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_gp                                                                         (B[m[39;49m[K
-(B[m      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-sync_wq                                                                        (B[m[39;49m[K
-(B[m      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-kvfree_rcu_reclaim                                                             (B[m[39;49m[K
-(B[m      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_flushwq                                                                   (B[m[39;49m[K
-(B[m      8 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns                                                                          (B[m[39;49m[K
-(B[m     10 root       0 -20       0      0      0 I   0.0   0.0   0:01.31 kworker/0:0H-kblockd                                                                     (B[m[39;49m[K
-(B[m     13 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_percpu_wq                                                                   (B[m[39;49m[K
-(B[m     14 root      20   0       0      0      0 S   0.0   0.0   0:00.38 ksoftirqd/0                                                                              (B[m[39;49m[K
-(B[m     15 root      20   0       0      0      0 I   0.0   0.0   0:03.51 rcu_preempt                                                                              (B[m[39;49m[K
-(B[m     16 root      20   0       0      0      0 S   0.0   0.0   0:00.00 rcu_exp_par_gp_kthread_worker/0                                                          (B[m[39;49m[K
-(B[m     17 root      20   0       0      0      0 S   0.0   0.0   0:00.02 rcu_exp_gp_kthread_worker                                                                (B[m[39;49m[K
-(B[m     18 root      rt   0       0      0      0 S   0.0   0.0   0:00.13 migration/0                                                                              (B[m[39;49m[K
-(B[m     19 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kprobe-optimizer                                                                         (B[m[39;49m[K
-(B[m     20 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 idle_inject/0                                                                            (B[m[39;49m[K[?25l[H(B[mtop - 13:16:54 up  6:08,  1 user,  load average: 0.00, 0.06, 0.08(B[m[39;49m(B[m[39;49m[K
-Tasks:(B[m[39;49m[1m 254 (B[m[39;49mtotal,(B[m[39;49m[1m   1 (B[m[39;49mrunning,(B[m[39;49m[1m 253 (B[m[39;49msleeping,(B[m[39;49m[1m   0 (B[m[39;49mstopped,(B[m[39;49m[1m   0 (B[m[39;49mzombie(B[m[39;49m(B[m[39;49m[K
-%Cpu(s):(B[m[39;49m[1m  2.7 (B[m[39;49mus,(B[m[39;49m[1m  1.4 (B[m[39;49msy,(B[m[39;49m[1m  0.0 (B[m[39;49mni,(B[m[39;49m[1m 95.0 (B[m[39;49mid,(B[m[39;49m[1m  0.9 (B[m[39;49mwa,(B[m[39;49m[1m  0.0 (B[m[39;49mhi,(B[m[39;49m[1m  0.0 (B[m[39;49msi,(B[m[39;49m[1m  0.0 (B[m[39;49mst(B[m[39;49m(B[m (B[m[39;49m(B[m[39;49m[K
-MiB Mem :(B[m[39;49m[1m   7309.9 (B[m[39;49mtotal,(B[m[39;49m[1m    293.7 (B[m[39;49mfree,(B[m[39;49m[1m   3447.7 (B[m[39;49mused,(B[m[39;49m[1m   4159.3 (B[m[39;49mbuff/cache(B[m[39;49m(B[m (B[m[39;49m(B[m    (B[m[39;49m(B[m[39;49m[K
-MiB Swap:(B[m[39;49m[1m   4096.0 (B[m[39;49mtotal,(B[m[39;49m[1m   4095.3 (B[m[39;49mfree,(B[m[39;49m[1m      0.7 (B[m[39;49mused.(B[m[39;49m[1m   3862.2 (B[m[39;49mavail Mem (B[m[39;49m(B[m[39;49m[K
-[K
-[7m    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND                                                                                  (B[m[39;49m[K
-(B[m   7247 paul-ub+  20   0 1566496 126880 100344 S   5.4   1.7   2:58.98 ptyxis                                                                                   (B[m[39;49m[K
-(B[m[1m  17393 paul-ub+  20   0   13408   6204   4052 R   5.4   0.1   0:00.22 top                                                                                      (B[m[39;49m[K
-(B[m   5893 paul-ub+  20   0 4952444 258512 145452 S   3.6   3.5   5:10.60 gnome-shell                                                                              (B[m[39;49m[K
-(B[m    934 root      19  -1   51100  21596  19592 S   1.8   0.3   0:06.18 systemd-journal                                                                          (B[m[39;49m[K
-(B[m   6065 paul-ub+  20   0  917956  83504  67640 S   1.8   1.1   0:17.67 kdeconnectd                                                                              (B[m[39;49m[K
-(B[m  14859 paul-ub+  20   0   52.9g 172004 111276 S   1.8   2.3   0:59.37 msedge                                                                                   (B[m[39;49m[K
-(B[m      1 root      20   0   26708  17480  11200 S   0.0   0.2   0:15.73 systemd                                                                                  (B[m[39;49m[K
-(B[m      2 root      20   0       0      0      0 S   0.0   0.0   0:00.01 kthreadd                                                                                 (B[m[39;49m[K
-(B[m      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_workqueue_release                                                                   (B[m[39;49m[K
-(B[m      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-rcu_gp                                                                         (B[m[39;49m[K
-(B[m      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-sync_wq                                                                        (B[m[39;49m[K
-(B[m      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-kvfree_rcu_reclaim                                                             (B[m[39;49m[K
-(B[m      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-slub_flushwq                                                                   (B[m[39;49m[K
-(B[m      8 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-netns                                                                          (B[m[39;49m[K
-(B[m     10 root       0 -20       0      0      0 I   0.0   0.0   0:01.31 kworker/0:0H-kblockd                                                                     (B[m[39;49m[K
-(B[m     13 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/R-mm_percpu_wq                                                                   (B[m[39;49m[K
-(B[m     14 root      20   0       0      0      0 S   0.0   0.0   0:00.38 ksoftirqd/0                                                                              (B[m[39;49m[K
-(B[m     15 root      20   0       0      0      0 I   0.0   0.0   0:03.51 rcu_preempt                                                                              (B[m[39;49m[K
-(B[m     16 root      20   0       0      0      0 S   0.0   0.0   0:00.00 rcu_exp_par_gp_kthread_worker/0                                                          (B[m[39;49m[K
-(B[m     17 root      20   0       0      0      0 S   0.0   0.0   0:00.02 rcu_exp_gp_kthread_worker                                                                (B[m[39;49m[K
-(B[m     18 root      rt   0       0      0      0 S   0.0   0.0   0:00.13 migration/0                                                                              (B[m[39;49m[K
-(B[m     19 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kprobe-optimizer                                                                         (B[m[39;49m[K
-(B[m     20 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 idle_inject/0                                                                            (B[m[39;49m[K
-(B[m     21 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/0                                                                                  (B[m[39;49m[K
-(B[m     22 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/1                                                                                  (B[m[39;49m[K
-(B[m     23 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 idle_inject/1                                                                            (B[m[39;49m[K
-(B[m     24 root      rt   0       0      0      0 S   0.0   0.0   0:00.12 migration/1                                                                              (B[m[39;49m[K
-(B[m     25 root      20   0       0      0      0 S   0.0   0.0   0:00.08 ksoftirqd/1                                                                              (B[m[39;49m[K
-(B[m     27 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker/1:0H-kblockd                                                                     (B[m[39;49m[K
-(B[m     28 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/2                                                                                  (B[m[39;49m[K[?1l>[38;1H
-[?12l[?25h[K]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ ps
-[?2004l]133;C\]666;vte.shell.preexec!\    PID TTY          TIME CMD
-  16001 pts/1    00:00:00 bash
-  17430 pts/1    00:00:00 ps
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ df
-[?2004l]133;C\]666;vte.shell.preexec!\Filesystem     1K-blocks     Used Available Use% Mounted on
-tmpfs            1497072     2872   1494200   1% /run
-/dev/sda2      121399984 25906060  89280960  23% /
-tmpfs            3742672        8   3742664   1% /dev/shm
-efivarfs             128       57        67  46% /sys/firmware/efi/efivars
-none                1024        0      1024   0% /run/credentials/systemd-journald.service
-none                1024        0      1024   0% /run/credentials/systemd-resolved.service
-tmpfs            3742676    14276   3728400   1% /tmp
-/dev/sda1        1098628     6452   1092176   1% /boot/efi
-tmpfs             748532      200    748332   1% /run/user/1000
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ du
-[?2004l]133;C\]666;vte.shell.preexec!\4	./documents
-4	./practice-backup
-172	.
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ sudo whoami
-[?2004l]133;C\]666;vte.shell.preexec!\[sudo: authenticate] Password: ********        
-root
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ su -
-[?2004l]133;C\]666;vte.shell.preexec!\Password: 
-su: Authentication failure
-]666;vte.shell.postexec=1\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ apt --version
-[?2004l]133;C\]666;vte.shell.preexec!\apt 3.2.0 (amd64)
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ apt list --installed
-[?2004l]133;C\]666;vte.shell.preexec!\Listing... 0%Listing... 0%Listing... 0%              [?1h=[32m3cpio[0m/resolute,now 0.14.0-1ubuntu1 amd64 [installed,automatic][m
-[32m7zip[0m/resolute,now 26.00+dfsg-1 amd64 [installed][m
-[32maccountsservice[0m/resolute-updates,resolute-security,now 23.13.9-8ubuntu5.2 amd64 [installed,automatic][m
-[32macl[0m/resolute,now 2.3.2-2 amd64 [installed,automatic][m
-[32madduser[0m/resolute,resolute,now 3.153ubuntu1 all [installed,automatic][m
-[32madwaita-icon-theme[0m/resolute,resolute,now 50.0-1 all [installed,automatic][m
-[32malsa-base[0m/resolute,resolute,now 1.0.25+dfsg-0ubuntu9 all [installed,automatic][m
-[32malsa-topology-conf[0m/resolute,resolute,now 1.2.5.1-3build1 all [installed,automatic][m
-[32malsa-ucm-conf[0m/now 1.2.15.3-1ubuntu1.5 all [installed,upgradable to: 1.2.15.3-1ubuntu1.7][m
-[32malsa-utils[0m/resolute,now 1.2.15.2-1ubuntu1 amd64 [installed,automatic][m
-[32mamd64-microcode[0m/resolute,now 3.20251202.1ubuntu2 amd64 [installed,automatic][m
-[32manacron[0m/resolute,now 2.3-45ubuntu1 amd64 [installed,automatic][m
-[32mapparmor[0m/resolute-updates,now 5.0.2-0ubuntu1~26.04.1 amd64 [installed,automatic][m
-[32mapport-core-dump-handler[0m/resolute-updates,resolute-updates,now 2.34.1-0ubuntu0.1 all [installed,automatic][m
-[32mapport-gtk[0m/resolute-updates,resolute-updates,now 2.34.1-0ubuntu0.1 all [installed,automatic][m
-[32mapport-symptoms[0m/resolute,resolute,now 0.25build1 all [installed,automatic][m
-[32mapport[0m/resolute-updates,resolute-updates,now 2.34.1-0ubuntu0.1 all [installed,automatic][m
-[32mappstream[0m/resolute,now 1.1.2-1 amd64 [installed,automatic][m
-[32mapt-config-icons-hidpi[0m/resolute,resolute,now 1.1.2-1 all [installed,automatic][m
-[32mapt-config-icons[0m/resolute,resolute,now 1.1.2-1 all [installed,automatic][m
-[32mapt-transport-https[0m/resolute,resolute,now 3.2.0 all [installed][m
-[32mapt[0m/resolute,now 3.2.0 amd64 [installed,automatic][m
-[32maptdaemon-data[0m/resolute,resolute,now 2.0.2build1 all [installed,automatic][m
-[32maptdaemon[0m/resolute,resolute,now 2.0.2build1 all [installed,automatic][m
-[32maspell-en[0m/resolute,resolute,now 2020.12.07-0-1.1build1 all [installed,automatic][m
-[32maspell[0m/resolute,now 0.60.8.2-3 amd64 [installed,automatic][m
-[32mat-spi2-common[0m/resolute-updates,resolute-updates,now 2.60.4-0ubuntu0.1 all [installed,automatic][m
-[32mat-spi2-core[0m/resolute-updates,now 2.60.4-0ubuntu0.1 amd64 [installed,automatic][m
-[32maudispd-plugins[0m/resolute-updates,now 1:4.1.2-1ubuntu0.1 amd64 [installed][m
-[32mauditd[0m/resolute-updates,now 1:4.1.2-1ubuntu0.1 amd64 [installed][m
-[32mavahi-daemon[0m/resolute-updates,resolute-security,now 0.8-18ubuntu1.1 amd64 [installed,automatic][m
-[32mbaobab[0m/resolute,now 49.1-2 amd64 [installed,automatic][m
-[32mbase-files[0m/resolute-updates,now 14ubuntu6.2 amd64 [installed,automatic][m
-[32mbase-passwd[0m/resolute,now 3.6.8 amd64 [installed,automatic][m
-[32mbash-completion[0m/resolute,resolute,now 1:2.16.0-8build1 all [installed,automatic][m
-[32mbash[0m/resolute,now 5.3-2ubuntu1 amd64 [installed,automatic][m
-[7mlines 1-36[27m[K[K[7mlines 1-36[27m[K[K[K[7mDetermining length of file... (interrupt to abort)[27m[K[K[7mlines 1-36/2192 2%[27m[K[K[7mNo next tag  (press RETURN)[27m[37;1H[K[K[7mlines 1-36/2192 2%[27m[K[K[?1l>]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ apt search nano
-[?2004l]133;C\]666;vte.shell.preexec!\Sorting... 0%Sorting... 0%Sorting... 0%              Full Text Search... 50%Full Text Search... 50%Full Text Search... 90%                        [?1h=[32malpine-pico[0m/resolute 2.26+dfsg-5 amd64[m
-  Simple text editor from Alpine, a text-based email client[m
-[m
-[32marduino-core-avr[0m/resolute,resolute 1.8.6+dfsg-1 all[m
-  Arduino Core for AVR microcontroller[m
-[m
-[32mbornagain[0m/resolute 23.0-6 amd64[m
-  Simulate and fit X-ray and neutron GISAS -- binary[m
-[m
-[32mbornagain-doc[0m/resolute,resolute 23.0-6 all[m
-  Simulate and fit X-ray and neutron GISAS -- doc[m
-[m
-[32mc2x[0m/resolute 2.42.a+ds-2 amd64[m
-  converter between DFT electronic structure codes formats[m
-[m
-[32mcanu[0m/resolute 2.2+dfsg-5build1 amd64[m
-  single molecule sequence assembler for genomes[m
-[m
-[32mcutesv[0m/resolute,resolute 2.1.1-1build1 all[m
-  comprehensive discovery of structural variations of genomic sequences[m
-[m
-[32mfast5[0m/resolute,resolute 0.6.5-9build4 all[m
-  utilities for manipulating Oxford Nanopore Fast5 files[m
-[m
-[32mflye[0m/resolute 2.9.6+dfsg-2 amd64[m
-  de novo assembler for single molecule sequencing reads using repeat graphs[m
-[m
-[32mfonts-aenigma[0m/resolute,resolute 0.0.20080511+dfsg-5 all[m
-  465 free TrueType fonts by Brian Kent[m
-[m
-[32mgolang-github-sosodev-duration-dev[0m/resolute,resolute 1.3.0-1 all[m
-  ISO 8601 duration parsing in Go (library)[m
-[m
-[32mgr-satellites[0m/resolute 5.8.0-2build2 amd64[m
-  Collection of satellite telemetry signal decoders[m
-[m
-[7mlines 1-36[27m[K[K[?1l>]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ apt show nano
-[?2004l]133;C\]666;vte.shell.preexec!\[?1h=[1mPackage: [0m[32mnano[0m[m
-[1mVersion:[0m 8.7.1-1ubuntu0.1[m
-[1mPriority:[0m standard[m
-[1mSection:[0m editors[m
-[1mOrigin:[0m Ubuntu[m
-[1mMaintainer:[0m Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>[m
-[1mOriginal-Maintainer:[0m Jordi Mallach <jordi@debian.org>[m
-[1mBugs:[0m https://bugs.launchpad.net/ubuntu/+filebug[m
-[1mInstalled-Size: [0m893 kB[m
-[1mDepends:[0m libc6 (>= 2.38), libncursesw6 (>= 6), libtinfo6 (>= 6)[m
-[1mSuggests:[0m hunspell[m
-[1mConflicts:[0m pico[m
-[1mBreaks:[0m nano-tiny (<< 2.8.6-2)[m
-[1mReplaces:[0m nano-tiny (<< 2.8.6-2), pico[m
-[1mHomepage:[0m https://www.nano-editor.org/[m
-[1mTask:[0m standard, ubuntu-wsl, lubuntu-desktop-minimal[m
-[1mDownload-Size: [0m289 kB[m
-[1mAPT-Manual-Installed: [0mno[m
-[1mAPT-Sources: [0mhttp://gb.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages[m
-[1mDescription: [0msmall, friendly text editor inspired by Pico[m
- GNU nano is an easy-to-use text editor originally designed as a replacement[m
- for Pico, the ncurses-based editor from the non-free mailer package Pine[m
- (itself now available under the Apache License as Alpine).[m
- .[m
- However, GNU nano also implements many features missing in Pico, including:[m
- - undo/redo[m
- - line numbering[m
- - syntax coloring[m
- - soft-wrapping of overlong lines[m
- - selecting text by holding Shift[m
- - interactive search and replace (with regular expression support)[m
- - a go-to line (and column) command[m
- - support for multiple file buffers[m
- - auto-indentation[m
- - tab completion of filenames and search terms[m
- - toggling features while running[m
-[7mlines 1-36[27m[K[K[?1l>]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ [K]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ [K]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ [K]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ [K]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ ip addr
-[?2004l]133;C\]666;vte.shell.preexec!\1: [1;36mlo: [0m<LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
-    link/loopback [1;33m00:00:00:00:00:00[0m brd [1;33m00:00:00:00:00:00[0m
-    inet [1;35m127.0.0.1[0m/8 scope host lo
-       valid_lft forever preferred_lft forever
-    inet6 [1;94m::1[0m/128 scope host noprefixroute 
-       valid_lft forever preferred_lft forever
-2: [1;36menp4s0f2: [0m<NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc fq_codel state [1;31mDOWN [0mgroup default qlen 1000
-    link/ether [1;33me0:3f:49:b7:8f:7c[0m brd [1;33mff:ff:ff:ff:ff:ff[0m
-    altname enxe03f49b78f7c
-3: [1;36mwlp3s0: [0m<BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state [1;32mUP [0mgroup default qlen 1000
-    link/ether [1;33m40:f0:2f:d0:33:eb[0m brd [1;33mff:ff:ff:ff:ff:ff[0m
-    altname wlx40f02fd033eb
-    inet [1;35m192.168.1.217[0m/24 brd [1;35m192.168.1.255 [0mscope global dynamic noprefixroute wlp3s0
-       valid_lft 83416sec preferred_lft 83416sec
-    inet6 [1;94m2a00:23c6:c9a7:ff01:f4ab:dce2:fe59:a746[0m/64 scope global temporary dynamic 
-       valid_lft 288sec preferred_lft 108sec
-    inet6 [1;94m2a00:23c6:c9a7:ff01:6519:cf0c:3092:4320[0m/64 scope global dynamic mngtmpaddr noprefixroute 
-       valid_lft 288sec preferred_lft 108sec
-    inet6 [1;94mfd48:b3a1:c14f:d8ed:a8c6:5ccc:defc:2b0d[0m/64 scope global temporary dynamic 
-       valid_lft 1732sec preferred_lft 1732sec
-    inet6 [1;94mfd48:b3a1:c14f:d8ed:10a:8512:ea95:bf5c[0m/64 scope global dynamic mngtmpaddr noprefixroute 
-       valid_lft 1732sec preferred_lft 1732sec
-    inet6 [1;94mfe80::6b11:3819:5110:da48[0m/64 scope link noprefixroute 
-       valid_lft forever preferred_lft forever
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ ip route
-[?2004l]133;C\]666;vte.shell.preexec!\default via [1;35m192.168.1.254 [0mdev [1;36mwlp3s0 [0mproto dhcp src [1;35m192.168.1.217 [0mmetric 600 
-[1;35m192.168.1.0/24 [0mdev [1;36mwlp3s0 [0mproto kernel scope link src [1;35m192.168.1.217 [0mmetric 600 
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ ping -c 4 w.[K[K1.1.1.1
-[?2004l]133;C\]666;vte.shell.preexec!\PING 1.1.1.1 (1.1.1.1) 56(84) bytes of data.
-64 bytes from 1.1.1.1: icmp_seq=1 ttl=57 time=14.2 ms
-64 bytes from 1.1.1.1: icmp_seq=2 ttl=57 time=15.2 ms
-64 bytes from 1.1.1.1: icmp_seq=3 ttl=57 time=18.7 ms
-64 bytes from 1.1.1.1: icmp_seq=4 ttl=57 time=15.4 ms
-
---- 1.1.1.1 ping statistics ---
-4 packets transmitted, 4 received, 0% packet loss, time 3003ms
-rtt min/avg/max/mdev = 14.193/15.896/18.739/1.707 ms
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ ping https://ex[K[K[K/www.google.com
-[?2004l]133;C\]666;vte.shell.preexec!\ping: https://www.google.com: Name or service not known
-]666;vte.shell.postexec=2\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ pint https://example.com
-[?2004l]133;C\]666;vte.shell.preexec!\Command 'pint' not found, but there are 23 similar ones.
-]666;vte.shell.postexec=127\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ pint https://example.com[1P[1@g
-[?2004l]133;C\]666;vte.shell.preexec!\ping: https://example.com: Name or service not known
-]666;vte.shell.postexec=2\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ curl -I https:??[K[K//example.com
-[?2004l]133;C\]666;vte.shell.preexec!\HTTP/2 200 
-[1mdate[0m: Mon, 30 Nov 2026 13:38:16 GMT
-[1mcontent-type[0m: text/html; charset=utf-8
-[1mserver[0m: cloudflare
-[1mlast-modified[0m: Thu, 26 Nov 2026 17:29:13 GMT
-[1mallow[0m: GET, HEAD
-[1maccept-ranges[0m: bytes
-[1mage[0m: 10055
-[1mcf-cache-status[0m: HIT
-[1mcf-ray[0m: a62a4065281bbf0d-LHR
-[1malt-svc[0m: h3=":443"; ma=86400
-
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ dig google.com
-[?2004l]133;C\]666;vte.shell.preexec!\
-; <<>> DiG 9.20.24-1ubuntu0.4-Ubuntu <<>> google.com
-;; global options: +cmd
-;; Got answer:
-;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 9629
-;; flags: qr rd ra; QUERY: 1, ANSWER: 6, AUTHORITY: 0, ADDITIONAL: 1
-
-;; OPT PSEUDOSECTION:
-; EDNS: version: 0, flags:; udp: 65494
-;; QUESTION SECTION:
-;google.com.			IN	A
-
-;; ANSWER SECTION:
-google.com.		291	IN	A	142.250.117.139
-google.com.		291	IN	A	142.250.117.102
-google.com.		291	IN	A	142.250.117.113
-google.com.		291	IN	A	142.250.117.101
-google.com.		291	IN	A	142.250.117.100
-google.com.		291	IN	A	142.250.117.138
-
-;; Query time: 15 msec
-;; SERVER: 127.0.0.53#53(127.0.0.53) (UDP)
-;; WHEN: Mon Nov 30 13:40:37 GMT 2026
-;; MSG SIZE  rcvd: 135
-
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ tracr[Keroute google.com
-[?2004l]133;C\]666;vte.shell.preexec!\traceroute to google.com (142.250.117.139), 64 hops max
-  1   192.168.1.254  1.266ms  1.050ms  1.001ms 
-  2   *  *  * 
-  3   62.172.102.229  13.910ms  18.073ms  15.608ms 
-  4   62.172.102.224  12.086ms  *  11.592ms 
-  5   194.74.16.223  46.630ms  10.845ms  10.816ms 
-  6   142.250.171.140  13.872ms  12.178ms  11.890ms 
-  7   142.250.117.139  13.170ms  12.343ms  13.167ms 
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ cat .et[K[K[K/etc/hosts
-[?2004l]133;C\]666;vte.shell.preexec!\127.0.0.1 localhost
-127.0.1.1 paul-ubuntu-X550CC
-
-# The following lines are desirable for IPv6 capable hosts
-::1     ip6-localhost ip6-loopback
-fe00::0 ip6-localnet
-ff00::0 ip6-mcastprefix
-ff02::1 ip6-allnodes
-ff02::2 ip6-allrouters
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ cat /etc/fstab
-[?2004l]133;C\]666;vte.shell.preexec!\# /etc/fstab: static file system information.
-#
-# Use 'blkid' to print the universally unique identifier for a
-# device; this may be used with UUID= as a more robust way to name devices
-# that works even if disks are added and removed. See fstab(5).
-#
-# <file system> <mount point>   <type>  <options>       <dump>  <pass>
-# / was on /dev/sdb2 during curtin installation
-/dev/disk/by-uuid/b9909b3d-35d4-45af-babb-852621a8c3ac / ext4 defaults 0 1
-# /boot/efi was on /dev/sdb1 during curtin installation
-/dev/disk/by-uuid/0759-F7EA /boot/efi vfat defaults 0 1
-/swap.img	none	swap	sw	0	0
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ cat /etc/resolv.conf
-[?2004l]133;C\]666;vte.shell.preexec!\# This is /run/systemd/resolve/stub-resolv.conf managed by man:systemd-resolved(8).
-# Do not edit.
-#
-# This file might be symlinked as /etc/resolv.conf. If you're looking at
-# /etc/resolv.conf and seeing this text, you have followed the symlink.
-#
-# This is a dynamic resolv.conf file for connecting local clients to the
-# internal DNS stub resolver of systemd-resolved. This file lists all
-# configured search domains.
-#
-# Run "resolvectl status" to see details about the uplink DNS servers
-# currently in use.
-#
-# Third party programs should typically not access this file directly, but only
-# through the symlink at /etc/resolv.conf. To manage man:resolv.conf(5) in a
-# different way, replace this symlink by a static file or a different symlink.
-#
-# See man:systemd-resolved.service(8) for details about the supported modes of
-# operation for /etc/resolv.conf.
-
-nameserver 127.0.0.53
-options edns0 trust-ad
-search home
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$  d[K[Kcd ..
-[?2004l]133;C\]666;vte.shell.preexec!\]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation[00m$ cd bash-commands-for-aplus/
-[?2004l]133;C\]666;vte.shell.preexec!\]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ git status --so[Khort
-[?2004l]133;C\]666;vte.shell.preexec!\[31m??[m ./
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ ls
-[?2004l]133;C\]666;vte.shell.preexec!\[0m[01;34mdocuments[0m  names.txt  [01;34mpractice-backup[0m  report.txt  terminal-session.txt
-]666;vte.shell.postexec=0\]7;file://paul-ubuntu-X550CC/home/paul-ubuntu/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]0;paul-ubuntu@paul-ubuntu-X550CC:~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus\]666;vte.shell.precmd!\[?2004h]0;paul-ubuntu@paul-ubuntu-X550CC: ~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[01;32mpaul-ubuntu@paul-ubuntu-X550CC[00m:[01;34m~/IT-Lab-Portfolio/01-scripting-and-automation/bash-commands-for-aplus[00m$ nano README.md
-[?2004l]133;C\]666;vte.shell.preexec!\[?2004h[?1049h[22;0;0t[1;37r(B[m[4l[?7h[39;49m[?1h=[?1h=[?25l[39;49m(B[m[H[2J[35;75H(B[0;7m[ New File ](B[m[H(B[0;7m  GNU nano 8.7.1                                                               README.md                                                                        [1;159H(B[m[36d(B[0;7m^G(B[m Help[36;17H(B[0;7m^O(B[m Write Out    (B[0;7m^F(B[m Where Is     (B[0;7m^K(B[m Cut[36;65H(B[0;7m^T(B[m Execute[81G(B[0;7m^C(B[m Location     (B[0;7mM-U(B[m Undo[36;113H(B[0;7mM-A(B[m Set Mark    (B[0;7mM-](B[m To Bracket  (B[0;7mM-B(B[m Previous[37d(B[0;7m^X(B[m Exit[37;17H(B[0;7m^R(B[m Read File    (B[0;7m^\(B[m Replace[49G(B[0;7m^U(B[m Paste[37;65H(B[0;7m^J(B[m Justify[81G(B[0;7m^/(B[m Go To Line   (B[0;7mM-E(B[m Redo[37;113H(B[0;7mM-6(B[m Copy[37;129H(B[0;7m^B(B[m Where Was    (B[0;7mM-F(B[m Next[2d[?12l[?25h[?25l[1;90H(B[0;7m*[35d(B[m[K[1;159H[2d(B[0;1m[33m# Linux Bash Commands – CompTIA A+ Core 2[4d## Overview[5d[39m(B[mPractical Linux command-line exercises completed using Ubuntu as part of CompTIA A+ Core 2 preparation.[7d(B[0;1m[33m## Topics Covered[8d[35m- [39m(B[mDirectory navigation and file management[9d(B[0;1m[35m- [39m(B[mFile permissions and ownership commands[10d(B[0;1m[35m- [39m(B[mSearching files using grep and find[11d(B[0;1m[35m- [39m(B[mViewing file contents[12d(B[0;1m[35m- [39m(B[mProcess monitoring using top and ps[13d(B[0;1m[35m- [39m(B[mDisk usage using df and du[14d(B[0;1m[35m- [39m(B[mFilesystem commands: fsck and mount[15d(B[0;1m[35m- [39m(B[mAdministrative privileges using sudo and su[16d(B[0;1m[35m- [39m(B[mPackage management using apt and dnf[17d(B[0;1m[35m- [39m(B[mLinux networking commands[18d(B[0;1m[35m- [39m(B[mLinux configuration files and system components[20d(B[0;1m[33m## Practical Evidence[21d[36m`terminal-session.txt`[39m(B[m contains the recorded terminal session demonstrating the commands and exercises.[23d(B[0;1m[33m## Environment[24d[35m- [39m(B[mOperating system: Ubuntu Linux[25d(B[0;1m[35m-
