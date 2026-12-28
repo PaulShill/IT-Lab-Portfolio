@@ -1,0 +1,1138 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261221104435
+Username: PAUL_SHILL_LAPT\pauls
+RunAs User: PAUL_SHILL_LAPT\pauls
+Configuration Name: 
+Machine: PAUL_SHILL_LAPT (Microsoft Windows NT 10.0.26200.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 25916
+PSVersion: 5.1.26100.9711
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9711
+BuildVersion: 10.0.26100.9711
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is powershell-lab-session-2.txt
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs> $charecter = "Siri"
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs> $charecter
+Siri
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs> write-output $charecter
+Siri
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs> $character = "Lightsong"
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs> $planet = "Nalthis"
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs> write-output "$character is from $planet"
+Lightsong is from Nalthis
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs> $charecter = "Siri"
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs> write-output "$character is a princess of Idris"
+Lightsong is a princess of Idris
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs> $charecter = "Vivenna"
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs> write-output "$character is a princess of Idris"
+Lightsong is a princess of Idris
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs> $character = "Siri"
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs> write-output "$character is a princess of Idris"
+Siri is a princess of Idris
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs> $character = "Vivenna"
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs> write-output "$character is a princess of Idris"
+Vivenna is a princess of Idris
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs> $firstname = "Kaladin"
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs> $lastname = "Stormblessed"
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs> $username = "kstormblessed"
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs> write-output "First name: $firstname"
+First name: Kaladin
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs> $charactaer = "Siri"
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs> $folder = ".\Warbreaker\Characters"
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs> new-item "$folder\$character.txt"
+new-item : Could not find a part of the path 
+'C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\Warbreaker\Characters\Vivenna.txt'.
+At line:1 char:1
++ new-item "$folder\$character.txt"
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\pauls\...ers\Vivenna.txt:String) [New-Item], 
+DirectoryNotFoundException
+    + FullyQualifiedErrorId : NewItemIOError,Microsoft.PowerShell.Commands.NewItemCommand
+new-item : Could not find a part of the path 'C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\Warbreaker\Characters\Vivenna.txt'.
+At line:1 char:1
++ new-item "$folder\$character.txt"
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\pauls\...ers\Vivenna.txt:String) [New-Item], DirectoryNotFoundException
+    + FullyQualifiedErrorId : NewItemIOError,Microsoft.PowerShell.Commands.NewItemCommand
+
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs> $folder = ".\TestFolder2\Warbreaker\Characters"
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs> new-item "$folder\$character.txt"
+new-item : Could not find a part of the path 'C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Lab
+s\TestFolder2\Warbreaker\Characters\Vivenna.txt'.
+At line:1 char:1
++ new-item "$folder\$character.txt"
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\pauls\...ers\Vivenna.txt:String) [New-Item], 
+DirectoryNotFoundException
+    + FullyQualifiedErrorId : NewItemIOError,Microsoft.PowerShell.Commands.NewItemCommand
+new-item : Could not find a part of the path 'C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2\Warbreaker\Characters\Vivenna.txt'.
+At line:1 char:1
++ new-item "$folder\$character.txt"
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\pauls\...ers\Vivenna.txt:String) [New-Item], DirectoryNotFoundException
+    + FullyQualifiedErrorId : NewItemIOError,Microsoft.PowerShell.Commands.NewItemCommand
+
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs> ls
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        18/12/2026     12:42                TestFolder
+d-----        18/12/2026     12:40                TestFolder2
+-a----        18/12/2026     12:42         345842 powershell-lab-session-1.txt
+-a----        21/12/2026     10:44            621 powershell-lab-session-2.txt
+-a----        18/12/2026     12:42              0 sanderson.txt
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs> cd .\TestFolder2\
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2> ls
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        18/12/2026     12:38             45 notes-backup.txt
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2> cd ..
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs> ls
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        18/12/2026     12:42                TestFolder
+d-----        18/12/2026     12:40                TestFolder2
+-a----        18/12/2026     12:42         345842 powershell-lab-session-1.txt
+-a----        21/12/2026     10:44            621 powershell-lab-session-2.txt
+-a----        18/12/2026     12:42              0 sanderson.txt
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs> get-childitem -directory -recurse -filter Warbreaker
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs> cd .\TestFolder2\
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2> mkdir Warbreaker
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        21/12/2026     10:59                Warbreaker
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2> mkdir .\Warbreaker\Charecters
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2\Warbreaker
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        21/12/2026     10:59                Charecters
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2> mkdir .\Warbreaker\Backup
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2\Warbreaker
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        21/12/2026     11:00                Backup
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2> ls .\Warbreaker
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2\Warbreaker
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        21/12/2026     11:00                Backup
+d-----        21/12/2026     10:59                Charecters
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2> cd .\Warbreaker\Charecters\
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2\Warbreaker\Charecters> pwd
+
+Path
+----
+C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2\Warbreaker\Charecters
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2\Warbreaker\Charecters> $character = "Siri"
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2\Warbreaker\Charecters> new-item "$character.txt"
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2\Warbreaker\Charecters
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        21/12/2026     11:01              0 Siri.txt
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2\Warbreaker\Charecters> $character = "Vivenna"
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2\Warbreaker\Charecters> new-item "$character.txt"
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2\Warbreaker\Charecters
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        21/12/2026     11:01              0 Vivenna.txt
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2\Warbreaker\Charecters> ls
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2\Warbreaker\Charecters
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        21/12/2026     11:01              0 Siri.txt
+-a----        21/12/2026     11:01              0 Vivenna.txt
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2\Warbreaker\Charecters> $character = "Lightsong"
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2\Warbreaker\Charecters> new-item "$character.txt"
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2\Warbreaker\Charecters
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        21/12/2026     11:02              0 Lightsong.txt
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2\Warbreaker\Charecters> ls
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2\Warbreaker\Charecters
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        21/12/2026     11:02              0 Lightsong.txt
+-a----        21/12/2026     11:01              0 Siri.txt
+-a----        21/12/2026     11:01              0 Vivenna.txt
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2\Warbreaker\Charecters> $character = "Siri"
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2\Warbreaker\Charecters> $description = "Princess of Idris"
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2\Warbreaker\Charecters> set-content "$character.txt" $description
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2\Warbreaker\Charecters> get-content siri.txt
+Princess of Idris
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2\Warbreaker\Charecters> $character = "Vivenna"
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2\Warbreaker\Charecters> set-content "$character.txt" $description
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2\Warbreaker\Charecters> get-content vivenna.txt
+Princess of Idris
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2\Warbreaker\Charecters> $character = "Lightsong"
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2\Warbreaker\Charecters> set-content "$character.txt" $description
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2\Warbreaker\Charecters> get-content lightsong.txt
+Princess of Idris
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2\Warbreaker\Charecters> $characters = @("Siri", "Vivenna", "Lightsong")
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2\Warbreaker\Charecters> $characters
+Siri
+Vivenna
+Lightsong
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2\Warbreaker\Charecters> $characters(0)
+At line:1 char:12
++ $characters(0)
++            ~
+Unexpected token '(' in expression or statement.
+At line:1 char:12
++ $characters(0)
++            ~
+Unexpected token '(' in expression or statement.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : UnexpectedToken
+
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2\Warbreaker\Charecters> $characters[0]
+Siri
+PS C:\Users\pauls\IT-Lab-Portfolio\01-Scripting-and-Automation\Powershell-Labs\TestFolder2\Warbreaker\Charecters> cd ~
+PS C:\Users\pauls> ls
+
+
+    Directory: C:\Users\pauls
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-r---        10/09/2026     15:01                Contacts
+d-----        15/12/2026     07:54                Documents
+d-r---        17/12/2026     11:10                Downloads
+d-r---        10/09/2026     15:01                Favorites
+d-----        18/12/2026     05:34                IT-Lab-Portfolio
+d-----        18/12/2026     05:24                IT-Lab-Portfolio-BACKUP
+d-r---        10/09/2026     15:01                Links
+d-r---        10/09/2026     15:01                Music
+dar--l        22/12/2026     09:04                OneDrive
+d-r---        10/09/2026     15:01                Saved Games
+d-r---        10/09/2026     15:29                Searches
+d-r---        10/09/2026     15:01                Videos
+-a----        09/11/2026     14:27             56 .gitconfig
+-a----        18/12/2026     05:20             26 .lesshst
+-a----        10/09/2026     15:05          26971 battery-report.html
+
+
+PS C:\Users\pauls> cd .\IT-Lab-Portfolio\
+PS C:\Users\pauls\IT-Lab-Portfolio> ls
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        18/12/2026     10:33                01-Scripting-and-Automation
+d-----        01/12/2026     12:57                02-Windows-Active-Directory
+d-----        22/12/2026     10:20                03-Entra-ID
+d-----        09/11/2026     14:35                04-Networking-and-Connectivity
+d-----        09/11/2026     14:31                05-Security-Operations-and-Hardening
+-a----        09/11/2026     14:31             39 .gitignore
+-a----        09/11/2026     14:31           9941 lab-session.txt
+-a----        09/11/2026     14:31             20 README.md
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio> cd .\03-Entra-ID\
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> ls
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        22/12/2026     10:21                Monitoring-and-Auditoring
+d-----        21/12/2026     10:26                Security-Hardening
+d-----        18/12/2026     07:27                User-and-Identity-Management
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> cd .\Monitoring-and-Auditoring\
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID\Monitoring-and-Auditoring> ls
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID\Monitoring-and-Auditoring
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        22/12/2026     09:41         162254 3-entra-configuring-app-access.png
+-a----        22/12/2026     10:01         164502 3-entra-configuring-SSO.png
+-a----        22/12/2026     10:15         158245 3-entra-inspecting-a-failed-sign-in.png
+-a----        22/12/2026     10:09         158123 3-entra-inspecting-audit-logs.png
+-a----        22/12/2026     10:13         185573 3-entra-inspecting-sign-in-logs.png
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID\Monitoring-and-Auditoring> notepad README.md
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID\Monitoring-and-Auditoring> ls
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID\Monitoring-and-Auditoring
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        22/12/2026     09:41         162254 3-entra-configuring-app-access.png
+-a----        22/12/2026     10:01         164502 3-entra-configuring-SSO.png
+-a----        22/12/2026     10:15         158245 3-entra-inspecting-a-failed-sign-in.png
+-a----        22/12/2026     10:09         158123 3-entra-inspecting-audit-logs.png
+-a----        22/12/2026     10:13         185573 3-entra-inspecting-sign-in-logs.png
+-a----        22/12/2026     10:25          10025 README.md
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID\Monitoring-and-Auditoring> git status --short
+?? ../../01-Scripting-and-Automation/Powershell-Labs/
+?? ./
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID\Monitoring-and-Auditoring> cd ..
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> cd ..
+PS C:\Users\pauls\IT-Lab-Portfolio> git status --short
+?? 01-Scripting-and-Automation/Powershell-Labs/
+?? 03-Entra-ID/Monitoring-and-Auditoring/
+PS C:\Users\pauls\IT-Lab-Portfolio> git add 03-Entra-ID/Monitoring-and-Auditing
+fatal: pathspec '03-Entra-ID/Monitoring-and-Auditing' did not match any files
+PS C:\Users\pauls\IT-Lab-Portfolio> git add 03-Entra-ID/Monitoring-and-Auditing/
+warning: could not open directory '03-Entra-ID/Monitoring-and-Auditing/': No such file or directory
+fatal: pathspec '03-Entra-ID/Monitoring-and-Auditing/' did not match any files
+PS C:\Users\pauls\IT-Lab-Portfolio> git add -A -- 03-Entra-ID
+
+PS C:\Users\pauls\IT-Lab-Portfolio> git status --short
+A  03-Entra-ID/Monitoring-and-Auditoring/3-entra-configuring-SSO.png
+A  03-Entra-ID/Monitoring-and-Auditoring/3-entra-configuring-app-access.png
+A  03-Entra-ID/Monitoring-and-Auditoring/3-entra-inspecting-a-failed-sign-in.png
+A  03-Entra-ID/Monitoring-and-Auditoring/3-entra-inspecting-audit-logs.png
+A  03-Entra-ID/Monitoring-and-Auditoring/3-entra-inspecting-sign-in-logs.png
+A  03-Entra-ID/Monitoring-and-Auditoring/README.md
+?? 01-Scripting-and-Automation/Powershell-Labs/
+PS C:\Users\pauls\IT-Lab-Portfolio> git commit -m "Add Entra ID Auditing and SSO Lab"
+[main 26d4322] Add Entra ID Auditing and SSO Lab
+ 6 files changed, 520 insertions(+)
+ create mode 100644 03-Entra-ID/Monitoring-and-Auditoring/3-entra-configuring-SSO.png
+ create mode 100644 03-Entra-ID/Monitoring-and-Auditoring/3-entra-configuring-app-access.png
+ create mode 100644 03-Entra-ID/Monitoring-and-Auditoring/3-entra-inspecting-a-failed-sign-in.png
+ create mode 100644 03-Entra-ID/Monitoring-and-Auditoring/3-entra-inspecting-audit-logs.png
+ create mode 100644 03-Entra-ID/Monitoring-and-Auditoring/3-entra-inspecting-sign-in-logs.png
+ create mode 100644 03-Entra-ID/Monitoring-and-Auditoring/README.md
+PS C:\Users\pauls\IT-Lab-Portfolio> git push origin main
+Enumerating objects: 12, done.
+Counting objects: 100% (12/12), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (10/10), done.
+Writing objects: 100% (10/10), 751.82 KiB | 25.06 MiB/s, done.
+Total 10 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/PaulShill/IT-Lab-Portfolio.git
+   99aa6d3..26d4322  main -> main
+PS C:\Users\pauls\IT-Lab-Portfolio> ls
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        18/12/2026     10:33                01-Scripting-and-Automation
+d-----        01/12/2026     12:57                02-Windows-Active-Directory
+d-----        22/12/2026     10:20                03-Entra-ID
+d-----        09/11/2026     14:35                04-Networking-and-Connectivity
+d-----        09/11/2026     14:31                05-Security-Operations-and-Hardening
+-a----        09/11/2026     14:31             39 .gitignore
+-a----        09/11/2026     14:31           9941 lab-session.txt
+-a----        09/11/2026     14:31             20 README.md
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio> cd .\03-Entra-ID\
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> ls
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        22/12/2026     10:24                Monitoring-and-Auditoring
+d-----        21/12/2026     10:26                Security-Hardening
+d-----        18/12/2026     07:27                User-and-Identity-Management
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> mkdir App-Registrations-and-Permissions
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        23/12/2026     07:54                App-Registrations-and-Permissions
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> ls
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        23/12/2026     07:54                App-Registrations-and-Permissions
+d-----        22/12/2026     10:24                Monitoring-and-Auditoring
+d-----        21/12/2026     10:26                Security-Hardening
+d-----        18/12/2026     07:27                User-and-Identity-Management
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> cd .\App-Registrations-and-Permissions\
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID\App-Registrations-and-Permissions> notepad README.md
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID\App-Registrations-and-Permissions> ls
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID\App-Registrations-and-Permissions
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        23/12/2026     07:03         192375 4-entra-configuring-app-scopes.png
+-a----        23/12/2026     07:31         143518 4-entra-configuring-certifcates.png
+-a----        23/12/2026     07:47         151435 4-entra-configuring-owners.png
+-a----        23/12/2026     07:55           5838 README.md
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID\App-Registrations-and-Permissions> cd ..
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> mkdir Device-Registration-and-Management
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        24/12/2026     04:41                Device-Registration-and-Management
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> ls
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        23/12/2026     07:57                App-Registrations-and-Permissions
+d-----        24/12/2026     04:41                Device-Registration-and-Management
+d-----        22/12/2026     10:24                Monitoring-and-Auditoring
+d-----        21/12/2026     10:26                Security-Hardening
+d-----        18/12/2026     07:27                User-and-Identity-Management
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> notepad README.md
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> ls
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        23/12/2026     07:57                App-Registrations-and-Permissions
+d-----        24/12/2026     04:43                Device-Registration-and-Management
+d-----        22/12/2026     10:24                Monitoring-and-Auditoring
+d-----        21/12/2026     10:26                Security-Hardening
+d-----        18/12/2026     07:27                User-and-Identity-Management
+-a----        24/12/2026     04:42           4309 README.md
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> mv README.md 'C:\Documents and Settings\'
+mv : Access to the path is denied.
+At line:1 char:1
++ mv README.md 'C:\Documents and Settings\'
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\pauls\...ra-ID\README.md:FileInfo) [Move-Item], 
+UnauthorizedAccessException
+    + FullyQualifiedErrorId : MoveFileInfoItemUnauthorizedAccessError,Microsoft.PowerShell.Commands.MoveItemCommand
+mv : Access to the path is denied.
+At line:1 char:1
++ mv README.md 'C:\Documents and Settings\'
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\pauls\...ra-ID\README.md:FileInfo) [Move-Item], UnauthorizedAccessException
+    + FullyQualifiedErrorId : MoveFileInfoItemUnauthorizedAccessError,Microsoft.PowerShell.Commands.MoveItemCommand
+
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> mv README.d .\Device-Registration-and-Management\
+mv : Cannot find path 'C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID\README.d' because it does not exist.
+At line:1 char:1
++ mv README.d .\Device-Registration-and-Management\
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\pauls\...tra-ID\README.d:String) [Move-Item], 
+ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.MoveItemCommand
+mv : Cannot find path 'C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID\README.d' because it does not exist.
+At line:1 char:1
++ mv README.d .\Device-Registration-and-Management\
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\pauls\...tra-ID\README.d:String) [Move-Item], ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.MoveItemCommand
+
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> move-item .\README.d .\Device-Registration-and-Management\
+move-item : Cannot find path 'C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID\README.d' because it does not exist.
+At line:1 char:1
++ move-item .\README.d .\Device-Registration-and-Management\
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\pauls\...tra-ID\README.d:String) [Move-Item], 
+ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.MoveItemCommand
+move-item : Cannot find path 'C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID\README.d' because it does not exist.
+At line:1 char:1
++ move-item .\README.d .\Device-Registration-and-Management\
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\pauls\...tra-ID\README.d:String) [Move-Item], ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.MoveItemCommand
+
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> move-item .\README.md .\Device-Registration-and-Management\
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> ls
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        23/12/2026     07:57                App-Registrations-and-Permissions
+d-----        24/12/2026     04:45                Device-Registration-and-Management
+d-----        22/12/2026     10:24                Monitoring-and-Auditoring
+d-----        21/12/2026     10:26                Security-Hardening
+d-----        18/12/2026     07:27                User-and-Identity-Management
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> cd .\Device-Registration-and-Management\
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID\Device-Registration-and-Management> ls
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID\Device-Registration-and-Management
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        23/12/2026     09:49         133690 5-entra-connected-device.png
+-a----        23/12/2026     09:42         778730 5-entra-connecting-vm-to-entra.png
+-a----        23/12/2026     09:39         228012 5-entra-creating-a-vm.png
+-a----        23/12/2026     09:48         146102 5-entra-device-settings.png
+-a----        24/12/2026     04:36         158627 5-entra-inspecting-audit-logs.png
+-a----        23/12/2026     09:43         130095 5-entra-managing-devices.png
+-a----        24/12/2026     04:42           4309 README.md
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID\Device-Registration-and-Management> cd ..
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> cd ..
+PS C:\Users\pauls\IT-Lab-Portfolio> git status --short
+?? 01-Scripting-and-Automation/Powershell-Labs/
+?? 03-Entra-ID/App-Registrations-and-Permissions/
+?? 03-Entra-ID/Device-Registration-and-Management/
+PS C:\Users\pauls\IT-Lab-Portfolio> git add -- 03-Entra-ID
+
+PS C:\Users\pauls\IT-Lab-Portfolio> git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   03-Entra-ID/App-Registrations-and-Permissions/4-entra-configuring-app-scopes.png
+        new file:   03-Entra-ID/App-Registrations-and-Permissions/4-entra-configuring-certifcates.png
+        new file:   03-Entra-ID/App-Registrations-and-Permissions/4-entra-configuring-owners.png
+        new file:   03-Entra-ID/App-Registrations-and-Permissions/README.md
+        new file:   03-Entra-ID/Device-Registration-and-Management/5-entra-connected-device.png
+        new file:   03-Entra-ID/Device-Registration-and-Management/5-entra-connecting-vm-to-entra.png
+        new file:   03-Entra-ID/Device-Registration-and-Management/5-entra-creating-a-vm.png
+        new file:   03-Entra-ID/Device-Registration-and-Management/5-entra-device-settings.png
+        new file:   03-Entra-ID/Device-Registration-and-Management/5-entra-inspecting-audit-logs.png
+        new file:   03-Entra-ID/Device-Registration-and-Management/5-entra-managing-devices.png
+        new file:   03-Entra-ID/Device-Registration-and-Management/README.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        01-Scripting-and-Automation/Powershell-Labs/
+PS C:\Users\pauls\IT-Lab-Portfolio> git commit -m "Additional Entra ID Labs"
+[main 6a25af7] Additional Entra ID Labs
+ 11 files changed, 504 insertions(+)
+ create mode 100644 03-Entra-ID/App-Registrations-and-Permissions/4-entra-configuring-app-scopes.png
+ create mode 100644 03-Entra-ID/App-Registrations-and-Permissions/4-entra-configuring-certifcates.png
+ create mode 100644 03-Entra-ID/App-Registrations-and-Permissions/4-entra-configuring-owners.png
+ create mode 100644 03-Entra-ID/App-Registrations-and-Permissions/README.md
+ create mode 100644 03-Entra-ID/Device-Registration-and-Management/5-entra-connected-device.png
+ create mode 100644 03-Entra-ID/Device-Registration-and-Management/5-entra-connecting-vm-to-entra.png
+ create mode 100644 03-Entra-ID/Device-Registration-and-Management/5-entra-creating-a-vm.png
+ create mode 100644 03-Entra-ID/Device-Registration-and-Management/5-entra-device-settings.png
+ create mode 100644 03-Entra-ID/Device-Registration-and-Management/5-entra-inspecting-audit-logs.png
+ create mode 100644 03-Entra-ID/Device-Registration-and-Management/5-entra-managing-devices.png
+ create mode 100644 03-Entra-ID/Device-Registration-and-Management/README.md
+PS C:\Users\pauls\IT-Lab-Portfolio> git push origin main
+Enumerating objects: 18, done.
+Counting objects: 100% (18/18), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (16/16), done.
+Writing objects: 100% (16/16), 1.88 MiB | 69.00 KiB/s, done.
+Total 16 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/PaulShill/IT-Lab-Portfolio.git
+   26d4322..6a25af7  main -> main
+PS C:\Users\pauls\IT-Lab-Portfolio> ls
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        18/12/2026     10:33                01-Scripting-and-Automation
+d-----        01/12/2026     12:57                02-Windows-Active-Directory
+d-----        24/12/2026     04:45                03-Entra-ID
+d-----        09/11/2026     14:35                04-Networking-and-Connectivity
+d-----        09/11/2026     14:31                05-Security-Operations-and-Hardening
+-a----        09/11/2026     14:31             39 .gitignore
+-a----        09/11/2026     14:31           9941 lab-session.txt
+-a----        09/11/2026     14:31             20 README.md
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio> cd .\03-Entra-ID\
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> ls
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        23/12/2026     07:57                App-Registrations-and-Permissions
+d-----        24/12/2026     04:45                Device-Registration-and-Management
+d-----        22/12/2026     10:24                Monitoring-and-Auditoring
+d-----        21/12/2026     10:26                Security-Hardening
+d-----        18/12/2026     07:27                User-and-Identity-Management
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> notepad README.md
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> ls
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        23/12/2026     07:57                App-Registrations-and-Permissions
+d-----        24/12/2026     04:45                Device-Registration-and-Management
+d-----        22/12/2026     10:24                Monitoring-and-Auditoring
+d-----        21/12/2026     10:26                Security-Hardening
+d-----        18/12/2026     07:27                User-and-Identity-Management
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> notepad README.md
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> ls
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        23/12/2026     07:57                App-Registrations-and-Permissions
+d-----        24/12/2026     04:45                Device-Registration-and-Management
+d-----        22/12/2026     10:24                Monitoring-and-Auditoring
+d-----        21/12/2026     10:26                Security-Hardening
+d-----        18/12/2026     07:27                User-and-Identity-Management
+-a----        24/12/2026     05:06           2750 README.md
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> new-item "User-Lifecycle-Management" -itemtype directory
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        24/12/2026     05:08                User-Lifecycle-Management
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> ls
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        23/12/2026     07:57                App-Registrations-and-Permissions
+d-----        24/12/2026     04:45                Device-Registration-and-Management
+d-----        22/12/2026     10:24                Monitoring-and-Auditoring
+d-----        21/12/2026     10:26                Security-Hardening
+d-----        18/12/2026     07:27                User-and-Identity-Management
+d-----        24/12/2026     05:08                User-Lifecycle-Management
+-a----        24/12/2026     05:06           2750 README.md
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> move-item .\readme.md .\user-lifecycle-management
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> ls
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        23/12/2026     07:57                App-Registrations-and-Permissions
+d-----        24/12/2026     04:45                Device-Registration-and-Management
+d-----        22/12/2026     10:24                Monitoring-and-Auditoring
+d-----        21/12/2026     10:26                Security-Hardening
+d-----        18/12/2026     07:27                User-and-Identity-Management
+d-----        24/12/2026     05:09                User-Lifecycle-Management
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> cd .\User-Lifecycle-Management\
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID\User-Lifecycle-Management> ls
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID\User-Lifecycle-Management
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        24/12/2026     05:06           2750 readme.md
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID\User-Lifecycle-Management> get-content "readme.md"
+\# User Lifecycle Management â€“ Joiners, Movers and Leavers
+
+
+
+\## Overview
+
+
+
+This lab covers the manual management of user accounts throughout the employee lifecycle using Microsoft Entra ID Free.
+
+
+
+The exercise focused on three common IT administration scenarios: creating a new user, changing an existing user's access when their role changes, and removing access when an employee leaves.
+
+
+
+All accounts and scenarios used fictional Cosmere characters in a test tenant.
+
+
+
+\## 1. Joiner â€“ New Employee
+
+
+
+Created a new user account for \*\*Lift Edgedancer\*\*.
+
+
+
+The exercise covered:
+
+
+
+\- Creating a cloud-only user account.
+
+\- Setting the user's basic account details.
+
+\- Assigning the appropriate security group.
+
+\- Understanding how group membership can be used to manage access.
+
+
+
+\## 2. Mover â€“ Change of Role
+
+
+
+Worked through the process of changing an existing user's details and access following a change of role.
+
+
+
+This included:
+
+
+
+\- Updating the user's department and job information.
+
+\- Reviewing existing group memberships.
+
+\- Removing access that was no longer required.
+
+\- Adding the appropriate group membership for the new role.
+
+
+
+The aim was to ensure that a user's access reflects their current responsibilities.
+
+
+
+\## 3. Leaver â€“ Employee Departure
+
+
+
+Used \*\*Zane Venture\*\* to demonstrate the process of removing access when an employee leaves.
+
+
+
+The steps included:
+
+
+
+\- Disabling the user's account by changing the Account enabled setting.
+
+\- Revoking sign-in sessions to invalidate existing sessions and refresh tokens.
+
+\- Reviewing the importance of removing group memberships and application access as part of the wider offboarding process.
+
+
+
+The account was disabled rather than deleted, preserving the user object in the tenant.
+
+
+
+\## Key Learning Points
+
+
+
+\- User accounts need to be managed throughout their entire lifecycle, not just when they are first created.
+
+\- Security groups provide a straightforward way to manage access.
+
+\- Changes in job roles should trigger a review of existing permissions.
+
+\- Disabling an account prevents new sign-ins but does not, by itself, invalidate existing sessions.
+
+\- Revoking sessions is an important additional step when an employee leaves.
+
+\- Disabling an account and deleting an account are different actions.
+
+
+
+\## Environment
+
+
+
+\- Microsoft Entra ID Free
+
+\- Cloud-only test tenant
+
+\- Windows 11
+
+\- Microsoft Entra admin centre
+
+
+
+All activities were completed using features available with the free Entra ID licence. No paid Identity Governance or automated lifecycle management features were used.
+
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID\User-Lifecycle-Management> ls
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID\User-Lifecycle-Management
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        24/12/2026     05:02         163349 6-entra-leavers-process.png
+-a----        24/12/2026     05:04         104309 6-entra-movers-process.png
+-a----        24/12/2026     05:06           2750 readme.md
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID\User-Lifecycle-Management> cd ..
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> git status --short
+?? ../01-Scripting-and-Automation/Powershell-Labs/
+?? User-Lifecycle-Management/
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> git add --User-Lifecycle-Management
+error: unknown option `User-Lifecycle-Management'
+usage: git add [<options>] [--] <pathspec>...
+
+    -n, --[no-]dry-run    dry run
+    -v, --[no-]verbose    be verbose
+
+    -i, --[no-]interactive
+                          interactive picking
+    -p, --[no-]patch      select hunks interactively
+    --[no-]auto-advance   auto advance to the next file when selecting hunks interactively
+    -U, --unified <n>     generate diffs with <n> lines context
+    --inter-hunk-context <n>
+                          show context between diff hunks up to the specified number of lines
+    -e, --[no-]edit       edit current diff and apply
+    -f, --[no-]force      allow adding otherwise ignored files
+    -u, --[no-]update     update tracked files
+    --[no-]renormalize    renormalize EOL of tracked files (implies -u)
+    --[no-]resolved       add conflict-resolved tracked files
+    -N, --[no-]intent-to-add
+                          record only the fact that the path will be added later
+    -A, --[no-]all        add changes from all tracked and untracked files
+    --[no-]ignore-removal ignore paths removed in the working tree (same as --no-all)
+    --[no-]refresh        don't add, only refresh the index
+    --[no-]ignore-errors  just skip files which cannot be added because of errors
+    --[no-]ignore-missing check if - even missing - files are ignored in dry run
+    --[no-]sparse         allow updating entries outside of the sparse-checkout cone
+    --[no-]chmod (+|-)x   override the executable bit of the listed files
+    --[no-]pathspec-from-file <file>
+                          read pathspec from file
+    --[no-]pathspec-file-nul
+                          with --pathspec-from-file, pathspec elements are separated with NUL character
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> git add -- User-Lifecycle-Management
+
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> git status --short
+A  User-Lifecycle-Management/6-entra-leavers-process.png
+A  User-Lifecycle-Management/6-entra-movers-process.png
+A  User-Lifecycle-Management/readme.md
+?? ../01-Scripting-and-Automation/Powershell-Labs/
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   User-Lifecycle-Management/6-entra-leavers-process.png
+        new file:   User-Lifecycle-Management/6-entra-movers-process.png
+        new file:   User-Lifecycle-Management/readme.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ../01-Scripting-and-Automation/Powershell-Labs/
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> git commit -m "Add Entra User lifecycle management lab"
+[main ae5b66c] Add Entra User lifecycle management lab
+ 3 files changed, 126 insertions(+)
+ create mode 100644 03-Entra-ID/User-Lifecycle-Management/6-entra-leavers-process.png
+ create mode 100644 03-Entra-ID/User-Lifecycle-Management/6-entra-movers-process.png
+ create mode 100644 03-Entra-ID/User-Lifecycle-Management/readme.md
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> git push origin main
+Enumerating objects: 9, done.
+Counting objects: 100% (9/9), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (7/7), done.
+Writing objects: 100% (7/7), 241.31 KiB | 21.94 MiB/s, done.
+Total 7 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (2/2), completed with 2 local objects.
+To https://github.com/PaulShill/IT-Lab-Portfolio.git
+   6a25af7..ae5b66c  main -> main
+PS C:\Users\pauls\IT-Lab-Portfolio\03-Entra-ID> cd ..
+PS C:\Users\pauls\IT-Lab-Portfolio> ls
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        18/12/2026     10:33                01-Scripting-and-Automation
+d-----        28/12/2026     07:09                02-Windows-Active-Directory
+d-----        24/12/2026     05:09                03-Entra-ID
+d-----        09/11/2026     14:35                04-Networking-and-Connectivity
+d-----        09/11/2026     14:31                05-Security-Operations-and-Hardening
+-a----        09/11/2026     14:31             39 .gitignore
+-a----        09/11/2026     14:31           9941 lab-session.txt
+-a----        09/11/2026     14:31             20 README.md
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio> cd .\02-Windows-Active-Directory\
+PS C:\Users\pauls\IT-Lab-Portfolio\02-Windows-Active-Directory> ls
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\02-Windows-Active-Directory
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        25/11/2026     10:16                active-directory-administration
+d-----        01/12/2026     12:53                active-directory-hyper-v
+d-----        28/12/2026     07:09                Further-Admin-Practice
+d-----        01/12/2026     13:03                user-folder-managment
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\02-Windows-Active-Directory> cd .\Further-Admin-Practice\
+PS C:\Users\pauls\IT-Lab-Portfolio\02-Windows-Active-Directory\Further-Admin-Practice> ls
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\02-Windows-Active-Directory\Further-Admin-Practice
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        28/12/2026     06:56         251194 ADUC-Admin-Creating-Security-Groups.png
+-a----        28/12/2026     06:39         185733 ADUC-Admin-Creating-Users.png
+-a----        28/12/2026     06:31         183219 ADUC-Admin-Lab-Creating-The-OUs.png
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\02-Windows-Active-Directory\Further-Admin-Practice> notepad README.md
+PS C:\Users\pauls\IT-Lab-Portfolio\02-Windows-Active-Directory\Further-Admin-Practice> ls
+
+
+    Directory: C:\Users\pauls\IT-Lab-Portfolio\02-Windows-Active-Directory\Further-Admin-Practice
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        28/12/2026     06:56         251194 ADUC-Admin-Creating-Security-Groups.png
+-a----        28/12/2026     06:39         185733 ADUC-Admin-Creating-Users.png
+-a----        28/12/2026     06:31         183219 ADUC-Admin-Lab-Creating-The-OUs.png
+-a----        28/12/2026     07:15           8665 README.md
+
+
+PS C:\Users\pauls\IT-Lab-Portfolio\02-Windows-Active-Directory\Further-Admin-Practice> git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ../../01-Scripting-and-Automation/Powershell-Labs/
+        ./
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\pauls\IT-Lab-Portfolio\02-Windows-Active-Directory\Further-Admin-Practice> cd ..\..
+PS C:\Users\pauls\IT-Lab-Portfolio> git status --short --untracked-files=all
+?? "01-Scripting-and-Automation/Powershell-Labs/Cosmere Library/Archive/Kaladin-backup"
+?? "01-Scripting-and-Automation/Powershell-Labs/Cosmere Library/Cosmere-Favourites.txt"
+?? "01-Scripting-and-Automation/Powershell-Labs/Cosmere Library/Elantris/Characters/Galladon"
+?? "01-Scripting-and-Automation/Powershell-Labs/Cosmere Library/Elantris/Characters/Raoden"
+?? "01-Scripting-and-Automation/Powershell-Labs/Cosmere Library/Elantris/Characters/Sarene"
+?? "01-Scripting-and-Automation/Powershell-Labs/Cosmere Library/Mistborn/Characters/Elend"
+?? "01-Scripting-and-Automation/Powershell-Labs/Cosmere Library/Mistborn/Characters/Kelsier"
+?? "01-Scripting-and-Automation/Powershell-Labs/Cosmere Library/Mistborn/Characters/Sazed"
+?? "01-Scripting-and-Automation/Powershell-Labs/Cosmere Library/Stormlight-Archive/Books/Oathbringer"
+?? "01-Scripting-and-Automation/Powershell-Labs/Cosmere Library/Stormlight-Archive/Books/Rhythm of War"
+?? "01-Scripting-and-Automation/Powershell-Labs/Cosmere Library/Stormlight-Archive/Books/Way of the Kings"
+?? "01-Scripting-and-Automation/Powershell-Labs/Cosmere Library/Stormlight-Archive/Books/Wind and Truth"
+?? "01-Scripting-and-Automation/Powershell-Labs/Cosmere Library/Stormlight-Archive/Books/Words of Radiance"
+?? "01-Scripting-and-Automation/Powershell-Labs/Cosmere Library/Stormlight-Archive/Characters/Dalinar"
+?? "01-Scripting-and-Automation/Powershell-Labs/Cosmere Library/Stormlight-Archive/Characters/Kaladin"
+?? "01-Scripting-and-Automation/Powershell-Labs/Cosmere Library/Stormlight-Archive/Characters/Lift"
+?? "01-Scripting-and-Automation/Powershell-Labs/Cosmere Library/Stormlight-Archive/Characters/Shallan"
+?? "01-Scripting-and-Automation/Powershell-Labs/Cosmere Library/Warbreaker/Characters/Lightsong"
+?? "01-Scripting-and-Automation/Powershell-Labs/Cosmere Library/Warbreaker/Characters/Siri"
+?? "01-Scripting-and-Automation/Powershell-Labs/Cosmere Library/Warbreaker/Characters/Tonk-Fah"
+?? "01-Scripting-and-Automation/Powershell-Labs/Cosmere Library/Warbreaker/Characters/Vivenna"
+?? 01-Scripting-and-Automation/Powershell-Labs/TestFolder/brandon.txt
+?? 01-Scripting-and-Automation/Powershell-Labs/TestFolder/notes.txt
+?? 01-Scripting-and-Automation/Powershell-Labs/TestFolder/sanderson.txt
+?? 01-Scripting-and-Automation/Powershell-Labs/TestFolder2/Warbreaker/Charecters/Lightsong.txt
+?? 01-Scripting-and-Automation/Powershell-Labs/TestFolder2/Warbreaker/Charecters/Siri.txt
+?? 01-Scripting-and-Automation/Powershell-Labs/TestFolder2/Warbreaker/Charecters/Vivenna.txt
+?? 01-Scripting-and-Automation/Powershell-Labs/TestFolder2/notes-backup.txt
+?? 01-Scripting-and-Automation/Powershell-Labs/powershell-lab-session-1.txt
+?? 01-Scripting-and-Automation/Powershell-Labs/powershell-lab-session-2.txt
+?? 01-Scripting-and-Automation/Powershell-Labs/sanderson.txt
+?? 02-Windows-Active-Directory/Further-Admin-Practice/ADUC-Admin-Creating-Security-Groups.png
+?? 02-Windows-Active-Directory/Further-Admin-Practice/ADUC-Admin-Creating-Users.png
+?? 02-Windows-Active-Directory/Further-Admin-Practice/ADUC-Admin-Lab-Creating-The-OUs.png
+?? 02-Windows-Active-Directory/Further-Admin-Practice/README.md
+PS C:\Users\pauls\IT-Lab-Portfolio> git add -- "02-Windows-Active-Directory/Further-Admin-Practice/"
+
+PS C:\Users\pauls\IT-Lab-Portfolio> git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   02-Windows-Active-Directory/Further-Admin-Practice/ADUC-Admin-Creating-Security-Groups.png
+        new file:   02-Windows-Active-Directory/Further-Admin-Practice/ADUC-Admin-Creating-Users.png
+        new file:   02-Windows-Active-Directory/Further-Admin-Practice/ADUC-Admin-Lab-Creating-The-OUs.png
+        new file:   02-Windows-Active-Directory/Further-Admin-Practice/README.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        01-Scripting-and-Automation/Powershell-Labs/
+PS C:\Users\pauls\IT-Lab-Portfolio> git commit -m "Add additional AD admin practice lab"
+[main d21a09e] Add additional AD admin practice lab
+ 4 files changed, 462 insertions(+)
+ create mode 100644 02-Windows-Active-Directory/Further-Admin-Practice/ADUC-Admin-Creating-Security-Groups.png
+ create mode 100644 02-Windows-Active-Directory/Further-Admin-Practice/ADUC-Admin-Creating-Users.png
+ create mode 100644 02-Windows-Active-Directory/Further-Admin-Practice/ADUC-Admin-Lab-Creating-The-OUs.png
+ create mode 100644 02-Windows-Active-Directory/Further-Admin-Practice/README.md
+PS C:\Users\pauls\IT-Lab-Portfolio> git push origin main
+Enumerating objects: 10, done.
+Counting objects: 100% (10/10), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (8/8), done.
+Writing objects: 100% (8/8), 574.62 KiB | 30.24 MiB/s, done.
+Total 8 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (2/2), completed with 2 local objects.
+To https://github.com/PaulShill/IT-Lab-Portfolio.git
+   ae5b66c..d21a09e  main -> main
+PS C:\Users\pauls\IT-Lab-Portfolio> stop-transcript
+**********************
+Windows PowerShell transcript end
+End time: 20261228081412
+**********************
