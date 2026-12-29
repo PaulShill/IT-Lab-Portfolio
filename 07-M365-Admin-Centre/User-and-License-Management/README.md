@@ -1,8 +1,8 @@
-\# Lab 02 – Microsoft 365 User and Licence Management
+# Lab 02 – Microsoft 365 User and Licence Management
 
 
 
-\## Overview
+## Overview
 
 
 
@@ -18,23 +18,23 @@ I used fictional employees and departments from my Northstar Solutions test envi
 
 
 
-\## Environment
+## Environment
 
 
 
-\- Microsoft 365 Business Basic
+- Microsoft 365 Business Basic
 
-\- Microsoft 365 Admin Centre
+- Microsoft 365 Admin Centre
 
-\- Microsoft Entra ID
+- Microsoft Entra ID
 
-\- Windows 11
+- Windows 11
 
-\- Test domain: `paulshillgmail.onmicrosoft.com`
+- Test domain: `paulshillgmail.onmicrosoft.com`
 
 
 
-\## 1. User Account Management
+## 1. User Account Management
 
 
 
@@ -68,7 +68,7 @@ I also investigated the relationship between user accounts and Microsoft 365 lic
 
 
 
-\## 2. Licence Management
+## 2. Licence Management
 
 
 
@@ -102,7 +102,7 @@ This demonstrated that removing a Microsoft 365 licence does not automatically d
 
 
 
-\## 3. Joiner, Mover and Leaver (JML) Process
+## 3. Joiner, Mover and Leaver (JML) Process
 
 
 
@@ -114,7 +114,7 @@ I used Sazed as the test employee and worked through the three stages of the pro
 
 
 
-\### Joiner – New Employee
+### Joiner – New Employee
 
 
 
@@ -138,7 +138,7 @@ Tasks completed:
 
 
 
-\### Mover – Department Transfer
+### Mover – Department Transfer
 
 
 
@@ -166,7 +166,7 @@ The existing licence was retained because the employee's Microsoft 365 requireme
 
 
 
-\### Leaver – Employee Offboarding
+### Leaver – Employee Offboarding
 
 
 
@@ -198,7 +198,7 @@ In a production environment, additional considerations would include mailbox acc
 
 
 
-\## 4. Bulk User Creation
+## 4. Bulk User Creation
 
 
 
@@ -242,7 +242,7 @@ The exercise highlighted the importance of using the correct CSV structure and c
 
 
 
-\## 5. Group Management
+## 5. Group Management
 
 
 
@@ -250,7 +250,7 @@ Created and configured different group types to understand how they are used wit
 
 
 
-\### Security Groups
+### Security Groups
 
 
 
@@ -304,7 +304,7 @@ Security groups are primarily used to manage access and permissions, whereas Mic
 
 
 
-\## 6. Password and Account Troubleshooting
+## 6. Password and Account Troubleshooting
 
 
 
@@ -312,7 +312,7 @@ Worked through several simulated first-line support requests.
 
 
 
-\### Scenario 1 – Missing Licence
+### Scenario 1 – Missing Licence
 
 
 
@@ -346,7 +346,7 @@ Resolution:
 
 
 
-\### Scenario 2 – Forgotten Password
+### Scenario 2 – Forgotten Password
 
 
 
@@ -368,7 +368,7 @@ Resolution:
 
 
 
-\### Scenario 3 – Blocked Account
+### Scenario 3 – Blocked Account
 
 
 
@@ -396,7 +396,7 @@ Resolution:
 
 
 
-\## 7. Deleted User Recovery
+## 7. Deleted User Recovery
 
 
 
@@ -426,7 +426,7 @@ The exercise demonstrated that restoring a deleted account does not necessarily 
 
 
 
-\## Key Learning Points
+## Key Learning Points
 
 
 
@@ -456,7 +456,7 @@ During this lab I gained practical experience of:
 
 
 
-\## Lab Status
+## Lab Status
 
 
 
